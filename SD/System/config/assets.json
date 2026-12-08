@@ -1,0 +1,62 @@
+{
+  "format": "IBTASST1/v1",
+  "assets": [
+    {
+      "path": "/System/images/backgrounds/DEFAULT_COVER.img",
+      "bytes": 153624,
+      "crc32": 4291176948,
+      "sha256": "7e46d242b607261fa38b48012a5d8c107cd249b94277778547f872205ab30b8a",
+      "width": 320,
+      "height": 240
+    },
+    {
+      "path": "/System/images/weather/CLOUD.JPG",
+      "bytes": 30400,
+      "crc32": 2922867725,
+      "sha256": "79240c08ba94637bc1f85925e7b4478a8f9b570ab8776a7c864d04a6f302e848",
+      "width": 320,
+      "height": 240
+    },
+    {
+      "path": "/System/images/weather/FROST.JPG",
+      "bytes": 32415,
+      "crc32": 4050643647,
+      "sha256": "ba8ec3074fb35693263b3896d4e062d4beba6a5c561ad03946898d4bf96eb697",
+      "width": 320,
+      "height": 240
+    },
+    {
+      "path": "/System/images/weather/RAIN.JPG",
+      "bytes": 31967,
+      "crc32": 486144084,
+      "sha256": "e91de9aaf50117c91de06c0b4d9e8df31f6bf16195b612b4be1899715b8395bc",
+      "width": 320,
+      "height": 240
+    },
+    {
+      "path": "/System/images/weather/SNOW.JPG",
+      "bytes": 32660,
+      "crc32": 1955800966,
+      "sha256": "57a954c764af5813a26dc03025c5bdaf2afab901f23d07c9398da46cfa9b7cbc",
+      "width": 320,
+      "height": 240
+    },
+    {
+      "path": "/System/images/weather/SUN.JPG",
+      "bytes": 32760,
+      "crc32": 1215845169,
+      "sha256": "d1107797645929143b45d7071ccfb2904f31f294e28544b2cc4fd5f19b1e047d",
+      "width": 320,
+      "height": 240
+    },
+    {
+      "path": "/System/ui/MAIN320.RGB",
+      "bytes": 154624,
+      "crc32": 3779413510,
+      "sha256": "bd13c71e9fe93cc40909e71578718340ecfea008836b37f98f68c67b61274175",
+      "width": 320,
+      "height": 240
+    }
+  ],
+  "boot": "INTERNAL_UNCHANGED"
+}

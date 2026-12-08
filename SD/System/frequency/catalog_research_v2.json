@@ -1,0 +1,6608 @@
+{
+ "schema": "ibt-radio.frequency-catalog.v2",
+ "base_id": "R429_SCHUMANN_20261117",
+ "base_count": 350,
+ "new_count": 12,
+ "total": 362,
+ "categories": 18,
+ "type": "offline_research_catalog_NOT_firmware",
+ "profiles": [
+  {
+   "id": "R422-0001",
+   "name": "174 Hz",
+   "category": "Solfeggio",
+   "subcategory": "Solfeggio",
+   "mode": "sine",
+   "hz": [
+    174
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "community Solfeggio convention",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0002",
+   "name": "285 Hz",
+   "category": "Solfeggio",
+   "subcategory": "Solfeggio",
+   "mode": "sine",
+   "hz": [
+    285
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "community Solfeggio convention",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0003",
+   "name": "396 Hz",
+   "category": "Solfeggio",
+   "subcategory": "Solfeggio",
+   "mode": "sine",
+   "hz": [
+    396
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "community Solfeggio convention",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0004",
+   "name": "417 Hz",
+   "category": "Solfeggio",
+   "subcategory": "Solfeggio",
+   "mode": "sine",
+   "hz": [
+    417
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "community Solfeggio convention",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0005",
+   "name": "528 Hz",
+   "category": "Solfeggio",
+   "subcategory": "Solfeggio",
+   "mode": "sine",
+   "hz": [
+    528
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "community Solfeggio convention",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0006",
+   "name": "639 Hz",
+   "category": "Solfeggio",
+   "subcategory": "Solfeggio",
+   "mode": "sine",
+   "hz": [
+    639
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "community Solfeggio convention",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0007",
+   "name": "741 Hz",
+   "category": "Solfeggio",
+   "subcategory": "Solfeggio",
+   "mode": "sine",
+   "hz": [
+    741
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "community Solfeggio convention",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0008",
+   "name": "852 Hz",
+   "category": "Solfeggio",
+   "subcategory": "Solfeggio",
+   "mode": "sine",
+   "hz": [
+    852
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "community Solfeggio convention",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0009",
+   "name": "963 Hz",
+   "category": "Solfeggio",
+   "subcategory": "Solfeggio",
+   "mode": "sine",
+   "hz": [
+    963
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "community Solfeggio convention",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0010",
+   "name": "Sun",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave",
+   "mode": "sine",
+   "hz": [
+    126.22
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Hans Cousto table, Planetware",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0011",
+   "name": "Earth day",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave",
+   "mode": "sine",
+   "hz": [
+    194.18
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Hans Cousto table, Planetware",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0012",
+   "name": "Earth year",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave",
+   "mode": "sine",
+   "hz": [
+    136.1
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Hans Cousto table, Planetware",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0013",
+   "name": "Platonic year",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave",
+   "mode": "sine",
+   "hz": [
+    172.06
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Hans Cousto table, Planetware",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0014",
+   "name": "Synodic Moon",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave",
+   "mode": "sine",
+   "hz": [
+    210.42
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Hans Cousto table, Planetware",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0015",
+   "name": "Mercury",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave",
+   "mode": "sine",
+   "hz": [
+    141.27
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Hans Cousto table, Planetware",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0016",
+   "name": "Venus",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave",
+   "mode": "sine",
+   "hz": [
+    221.23
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Hans Cousto table, Planetware",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0017",
+   "name": "Mars",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave",
+   "mode": "sine",
+   "hz": [
+    144.72
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Hans Cousto table, Planetware",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0018",
+   "name": "Jupiter",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave",
+   "mode": "sine",
+   "hz": [
+    183.58
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Hans Cousto table, Planetware",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0019",
+   "name": "Saturn",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave",
+   "mode": "sine",
+   "hz": [
+    147.85
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Hans Cousto table, Planetware",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0020",
+   "name": "Uranus",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave",
+   "mode": "sine",
+   "hz": [
+    207.36
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Hans Cousto table, Planetware",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0021",
+   "name": "Neptune",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave",
+   "mode": "sine",
+   "hz": [
+    211.44
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Hans Cousto table, Planetware",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0022",
+   "name": "Pluto",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave",
+   "mode": "sine",
+   "hz": [
+    140.24
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Hans Cousto table, Planetware",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0023",
+   "name": "Root",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Chakra/Cousto",
+   "mode": "sine",
+   "hz": [
+    194.18
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Cousto mapping, as listed by cimatica.org",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0024",
+   "name": "Sacral",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Chakra/Cousto",
+   "mode": "sine",
+   "hz": [
+    210.42
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Cousto mapping, as listed by cimatica.org",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0025",
+   "name": "Solar plexus",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Chakra/Cousto",
+   "mode": "sine",
+   "hz": [
+    126.22
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Cousto mapping, as listed by cimatica.org",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0026",
+   "name": "Heart",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Chakra/Cousto",
+   "mode": "sine",
+   "hz": [
+    136.1
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Cousto mapping, as listed by cimatica.org",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0027",
+   "name": "Throat",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Chakra/Cousto",
+   "mode": "sine",
+   "hz": [
+    141.27
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Cousto mapping, as listed by cimatica.org",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0028",
+   "name": "Third eye",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Chakra/Cousto",
+   "mode": "sine",
+   "hz": [
+    221.23
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Cousto mapping, as listed by cimatica.org",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0029",
+   "name": "Crown",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Chakra/Cousto",
+   "mode": "sine",
+   "hz": [
+    172.06
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "Cousto mapping, as listed by cimatica.org",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0030",
+   "name": "C-based just pitch 256",
+   "category": "Zenei hangolások",
+   "subcategory": "Scientific pitch",
+   "mode": "sine",
+   "hz": [
+    256
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "cimatica.org conventional mapping",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0031",
+   "name": "C-based just pitch 288",
+   "category": "Zenei hangolások",
+   "subcategory": "Scientific pitch",
+   "mode": "sine",
+   "hz": [
+    288
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "cimatica.org conventional mapping",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0032",
+   "name": "C-based just pitch 320",
+   "category": "Zenei hangolások",
+   "subcategory": "Scientific pitch",
+   "mode": "sine",
+   "hz": [
+    320
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "cimatica.org conventional mapping",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0033",
+   "name": "C-based just pitch 341.3",
+   "category": "Zenei hangolások",
+   "subcategory": "Scientific pitch",
+   "mode": "sine",
+   "hz": [
+    341.3
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "cimatica.org conventional mapping",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0034",
+   "name": "C-based just pitch 384",
+   "category": "Zenei hangolások",
+   "subcategory": "Scientific pitch",
+   "mode": "sine",
+   "hz": [
+    384
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "cimatica.org conventional mapping",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0035",
+   "name": "C-based just pitch 426.7",
+   "category": "Zenei hangolások",
+   "subcategory": "Scientific pitch",
+   "mode": "sine",
+   "hz": [
+    426.7
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "cimatica.org conventional mapping",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0036",
+   "name": "C-based just pitch 480",
+   "category": "Zenei hangolások",
+   "subcategory": "Scientific pitch",
+   "mode": "sine",
+   "hz": [
+    480
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "cimatica.org conventional mapping",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0037",
+   "name": "Binaural 0.5 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 0.5,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0038",
+   "name": "Binaural 1 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 1,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0039",
+   "name": "Binaural 2 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 2,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0040",
+   "name": "Binaural 2.5 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 2.5,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0041",
+   "name": "Binaural 3 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 3,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0042",
+   "name": "Binaural 4 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 4,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0043",
+   "name": "Binaural 5 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 5,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0044",
+   "name": "Binaural 6 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 6,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0045",
+   "name": "Binaural 7 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 7,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0046",
+   "name": "Binaural 7.83 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 7.83,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0047",
+   "name": "Binaural 8 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 8,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0048",
+   "name": "Binaural 10 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 10,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0049",
+   "name": "Binaural 12 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 12,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0050",
+   "name": "Binaural 15 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 15,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0051",
+   "name": "Binaural 20 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 20,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0052",
+   "name": "Binaural 25 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 25,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0053",
+   "name": "Binaural 30 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 30,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0054",
+   "name": "Binaural 40 Hz",
+   "category": "Binaurális",
+   "subcategory": "Binaural beat",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 40,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration; 400 Hz carrier is design choice",
+   "params": {},
+   "notes": "Requires separate L/R headset output; not guaranteed with loudspeakers"
+  },
+  {
+   "id": "R422-0055",
+   "name": "Isochronic 1 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": 1,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration",
+   "params": {
+    "depth": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0056",
+   "name": "Isochronic 2 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": 2,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration",
+   "params": {
+    "depth": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0057",
+   "name": "Isochronic 2.5 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": 2.5,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration",
+   "params": {
+    "depth": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0058",
+   "name": "Isochronic 4 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": 4,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration",
+   "params": {
+    "depth": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0059",
+   "name": "Isochronic 6 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": 6,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration",
+   "params": {
+    "depth": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0060",
+   "name": "Isochronic 7.83 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": 7.83,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration",
+   "params": {
+    "depth": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0061",
+   "name": "Isochronic 8 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": 8,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration",
+   "params": {
+    "depth": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0062",
+   "name": "Isochronic 10 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": 10,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration",
+   "params": {
+    "depth": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0063",
+   "name": "Isochronic 12 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": 12,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration",
+   "params": {
+    "depth": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0064",
+   "name": "Isochronic 15 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": 15,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration",
+   "params": {
+    "depth": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0065",
+   "name": "Isochronic 20 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": 20,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration",
+   "params": {
+    "depth": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0066",
+   "name": "Isochronic 30 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": 30,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration",
+   "params": {
+    "depth": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0067",
+   "name": "Isochronic 40 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": 40,
+   "carrier": 400,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demonstration",
+   "params": {
+    "depth": 0.5
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0068",
+   "name": "220 Hz x 2",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    220,
+    440
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0069",
+   "name": "220 Hz x 3",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    220,
+    660
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0070",
+   "name": "220 Hz x 4",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    220,
+    880
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0071",
+   "name": "256 Hz x 2",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    256,
+    512
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0072",
+   "name": "256 Hz x 3",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    256,
+    768
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0073",
+   "name": "256 Hz x 4",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    256,
+    1024
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0074",
+   "name": "261.63 Hz x 2",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    261.63,
+    523.26
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0075",
+   "name": "261.63 Hz x 3",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    261.63,
+    784.89
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0076",
+   "name": "261.63 Hz x 4",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    261.63,
+    1046.52
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0077",
+   "name": "432 Hz x 2",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    432,
+    864
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0078",
+   "name": "432 Hz x 3",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    432,
+    1296
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0079",
+   "name": "432 Hz x 4",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    432,
+    1728
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0080",
+   "name": "440 Hz x 2",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    440,
+    880
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0081",
+   "name": "440 Hz x 3",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    440,
+    1320
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0082",
+   "name": "440 Hz x 4",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    440,
+    1760
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0083",
+   "name": "528 Hz x 2",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    528,
+    1056
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0084",
+   "name": "528 Hz x 3",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    528,
+    1584
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0085",
+   "name": "528 Hz x 4",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    528,
+    2112
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0086",
+   "name": "639 Hz x 2",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    639,
+    1278
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0087",
+   "name": "639 Hz x 3",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    639,
+    1917
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0088",
+   "name": "639 Hz x 4",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    639,
+    2556
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0089",
+   "name": "880 Hz x 2",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    880,
+    1760
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0090",
+   "name": "880 Hz x 3",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    880,
+    2640
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0091",
+   "name": "880 Hz x 4",
+   "category": "Harmóniák",
+   "subcategory": "Harmonics",
+   "mode": "multi_sine",
+   "hz": [
+    880,
+    3520
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived; user-editable",
+   "params": {
+    "mix": "equal_amplitude_normalized"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0092",
+   "name": "A4=432 MIDI 60",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    256.869
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0093",
+   "name": "A4=432 MIDI 61",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    272.143
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0094",
+   "name": "A4=432 MIDI 62",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    288.325
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0095",
+   "name": "A4=432 MIDI 63",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    305.47
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0096",
+   "name": "A4=432 MIDI 64",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    323.634
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0097",
+   "name": "A4=432 MIDI 65",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    342.879
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0098",
+   "name": "A4=432 MIDI 66",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    363.267
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0099",
+   "name": "A4=432 MIDI 67",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    384.868
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0100",
+   "name": "A4=432 MIDI 68",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    407.754
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0101",
+   "name": "A4=432 MIDI 69",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    432.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0102",
+   "name": "A4=432 MIDI 70",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    457.688
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0103",
+   "name": "A4=432 MIDI 71",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    484.904
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0104",
+   "name": "A4=432 MIDI 72",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    513.737
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0105",
+   "name": "A4=440 MIDI 60",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    261.626
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0106",
+   "name": "A4=440 MIDI 61",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    277.183
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0107",
+   "name": "A4=440 MIDI 62",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    293.665
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0108",
+   "name": "A4=440 MIDI 63",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    311.127
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0109",
+   "name": "A4=440 MIDI 64",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    329.628
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0110",
+   "name": "A4=440 MIDI 65",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    349.228
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0111",
+   "name": "A4=440 MIDI 66",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    369.994
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0112",
+   "name": "A4=440 MIDI 67",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    391.995
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0113",
+   "name": "A4=440 MIDI 68",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    415.305
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0114",
+   "name": "A4=440 MIDI 69",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    440.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0115",
+   "name": "A4=440 MIDI 70",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    466.164
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0116",
+   "name": "A4=440 MIDI 71",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    493.883
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0117",
+   "name": "A4=440 MIDI 72",
+   "category": "Zenei hangolások",
+   "subcategory": "Equal temperament",
+   "mode": "sine",
+   "hz": [
+    523.251
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "mathematically derived twelve-tone equal temperament",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0118",
+   "name": "White noise",
+   "category": "Zajok",
+   "subcategory": "Noise",
+   "mode": "noise",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic noise type",
+   "params": {
+    "color": "white"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0119",
+   "name": "Pink noise",
+   "category": "Zajok",
+   "subcategory": "Noise",
+   "mode": "noise",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic noise type",
+   "params": {
+    "color": "pink"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0120",
+   "name": "Brown noise",
+   "category": "Zajok",
+   "subcategory": "Noise",
+   "mode": "noise",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic noise type",
+   "params": {
+    "color": "brown"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0121",
+   "name": "Blue noise",
+   "category": "Zajok",
+   "subcategory": "Noise",
+   "mode": "noise",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic noise type",
+   "params": {
+    "color": "blue"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0122",
+   "name": "Violet noise",
+   "category": "Zajok",
+   "subcategory": "Noise",
+   "mode": "noise",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic noise type",
+   "params": {
+    "color": "violet"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0123",
+   "name": "40-200 Hz",
+   "category": "Söprések",
+   "subcategory": "Frequency sweep",
+   "mode": "sweep",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demo",
+   "params": {
+    "from_hz": 40,
+    "to_hz": 200,
+    "duration_s": 30,
+    "curve": "logarithmic"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0124",
+   "name": "80-800 Hz",
+   "category": "Söprések",
+   "subcategory": "Frequency sweep",
+   "mode": "sweep",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demo",
+   "params": {
+    "from_hz": 80,
+    "to_hz": 800,
+    "duration_s": 30,
+    "curve": "logarithmic"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0125",
+   "name": "100-1000 Hz",
+   "category": "Söprések",
+   "subcategory": "Frequency sweep",
+   "mode": "sweep",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demo",
+   "params": {
+    "from_hz": 100,
+    "to_hz": 1000,
+    "duration_s": 30,
+    "curve": "logarithmic"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0126",
+   "name": "200-2000 Hz",
+   "category": "Söprések",
+   "subcategory": "Frequency sweep",
+   "mode": "sweep",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demo",
+   "params": {
+    "from_hz": 200,
+    "to_hz": 2000,
+    "duration_s": 30,
+    "curve": "logarithmic"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0127",
+   "name": "400-4000 Hz",
+   "category": "Söprések",
+   "subcategory": "Frequency sweep",
+   "mode": "sweep",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demo",
+   "params": {
+    "from_hz": 400,
+    "to_hz": 4000,
+    "duration_s": 30,
+    "curve": "logarithmic"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0128",
+   "name": "1000-8000 Hz",
+   "category": "Söprések",
+   "subcategory": "Frequency sweep",
+   "mode": "sweep",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demo",
+   "params": {
+    "from_hz": 1000,
+    "to_hz": 8000,
+    "duration_s": 30,
+    "curve": "logarithmic"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0129",
+   "name": "80-12000 Hz",
+   "category": "Söprések",
+   "subcategory": "Frequency sweep",
+   "mode": "sweep",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "synthetic demo",
+   "params": {
+    "from_hz": 80,
+    "to_hz": 12000,
+    "duration_s": 30,
+    "curve": "logarithmic"
+   },
+   "notes": ""
+  },
+  {
+   "id": "R422-0130",
+   "name": "Vital Life Force (independently published)",
+   "category": "Cymatherapy",
+   "subcategory": "Manners-associated",
+   "mode": "multi_sine",
+   "hz": [
+    1041,
+    1087,
+    1101,
+    1215,
+    1335
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "soundalignment.com independent publication",
+   "params": {},
+   "notes": "Not evidence of treatment benefit; not verified authentic waveform"
+  },
+  {
+   "id": "R422-0131",
+   "name": "111 Hz",
+   "category": "Egyéb Hz-listák",
+   "subcategory": "Number frequencies",
+   "mode": "sine",
+   "hz": [
+    111
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "simple integer tone, not attributed to original source",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0132",
+   "name": "222 Hz",
+   "category": "Egyéb Hz-listák",
+   "subcategory": "Number frequencies",
+   "mode": "sine",
+   "hz": [
+    222
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "simple integer tone, not attributed to original source",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0133",
+   "name": "333 Hz",
+   "category": "Egyéb Hz-listák",
+   "subcategory": "Number frequencies",
+   "mode": "sine",
+   "hz": [
+    333
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "simple integer tone, not attributed to original source",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0134",
+   "name": "444 Hz",
+   "category": "Egyéb Hz-listák",
+   "subcategory": "Number frequencies",
+   "mode": "sine",
+   "hz": [
+    444
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "simple integer tone, not attributed to original source",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0135",
+   "name": "555 Hz",
+   "category": "Egyéb Hz-listák",
+   "subcategory": "Number frequencies",
+   "mode": "sine",
+   "hz": [
+    555
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "simple integer tone, not attributed to original source",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0136",
+   "name": "666 Hz",
+   "category": "Egyéb Hz-listák",
+   "subcategory": "Number frequencies",
+   "mode": "sine",
+   "hz": [
+    666
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "simple integer tone, not attributed to original source",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0137",
+   "name": "777 Hz",
+   "category": "Egyéb Hz-listák",
+   "subcategory": "Number frequencies",
+   "mode": "sine",
+   "hz": [
+    777
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "simple integer tone, not attributed to original source",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0138",
+   "name": "888 Hz",
+   "category": "Egyéb Hz-listák",
+   "subcategory": "Number frequencies",
+   "mode": "sine",
+   "hz": [
+    888
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "simple integer tone, not attributed to original source",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R422-0139",
+   "name": "999 Hz",
+   "category": "Egyéb Hz-listák",
+   "subcategory": "Number frequencies",
+   "mode": "sine",
+   "hz": [
+    999
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "simple integer tone, not attributed to original source",
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "R429X-0001",
+   "name": "Nap",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    126.22
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0002",
+   "name": "Föld trópusi év",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    136.1
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0003",
+   "name": "Föld szoláris nap",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    194.18
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0004",
+   "name": "Föld sziderikus nap",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    194.71
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0005",
+   "name": "Platón-év",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    172.06
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0006",
+   "name": "Hold szinodikus hónap",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    210.42
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0007",
+   "name": "Hold sziderikus hónap",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    227.43
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0008",
+   "name": "Hold kulmináció",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    187.61
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0009",
+   "name": "Hold meton-ciklus",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    229.22
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0010",
+   "name": "Hold Saros",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    241.56
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0011",
+   "name": "Hold apsis",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    246.04
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0012",
+   "name": "Hold csomópont",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    234.16
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0013",
+   "name": "Merkúr",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    141.27
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0014",
+   "name": "Vénusz",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    221.23
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0015",
+   "name": "Mars",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    144.72
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0016",
+   "name": "Jupiter",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    183.58
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0017",
+   "name": "Szaturnusz",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    147.85
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0018",
+   "name": "Uránusz",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    207.36
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0019",
+   "name": "Neptunusz",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    211.44
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0020",
+   "name": "Plútó új táblázat",
+   "category": "Kozmikus / csakra",
+   "subcategory": "Cosmic Octave – source values",
+   "mode": "sine",
+   "hz": [
+    140.64
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.planetware.de/octave/The_CoOc_Tuning.pdf",
+   "origin": "published_value",
+   "params": {},
+   "notes": "A közölt érték oktávtranszformációs hangolás, nem bolygó hangfelvétele."
+  },
+  {
+   "id": "R429X-0021",
+   "name": "Binaurális 200/201 Hz (Δ1)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    200,
+    201
+   ],
+   "beat": 1,
+   "carrier": 200,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0022",
+   "name": "Binaurális 200/202 Hz (Δ2)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    200,
+    202
+   ],
+   "beat": 2,
+   "carrier": 200,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0023",
+   "name": "Binaurális 200/203 Hz (Δ3)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    200,
+    203
+   ],
+   "beat": 3,
+   "carrier": 200,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0024",
+   "name": "Binaurális 200/204 Hz (Δ4)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    200,
+    204
+   ],
+   "beat": 4,
+   "carrier": 200,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0025",
+   "name": "Binaurális 200/205 Hz (Δ5)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    200,
+    205
+   ],
+   "beat": 5,
+   "carrier": 200,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0026",
+   "name": "Binaurális 200/206 Hz (Δ6)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    200,
+    206
+   ],
+   "beat": 6,
+   "carrier": 200,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0027",
+   "name": "Binaurális 200/207 Hz (Δ7)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    200,
+    207
+   ],
+   "beat": 7,
+   "carrier": 200,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0028",
+   "name": "Binaurális 200/208 Hz (Δ8)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    200,
+    208
+   ],
+   "beat": 8,
+   "carrier": 200,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0029",
+   "name": "Binaurális 200/210 Hz (Δ10)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    200,
+    210
+   ],
+   "beat": 10,
+   "carrier": 200,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0030",
+   "name": "Binaurális 200/212 Hz (Δ12)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    200,
+    212
+   ],
+   "beat": 12,
+   "carrier": 200,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0031",
+   "name": "Binaurális 200/220 Hz (Δ20)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    200,
+    220
+   ],
+   "beat": 20,
+   "carrier": 200,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0032",
+   "name": "Binaurális 200/230 Hz (Δ30)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    200,
+    230
+   ],
+   "beat": 30,
+   "carrier": 200,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0033",
+   "name": "Binaurális 200/240 Hz (Δ40)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    200,
+    240
+   ],
+   "beat": 40,
+   "carrier": 200,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0034",
+   "name": "Binaurális 300/301 Hz (Δ1)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    300,
+    301
+   ],
+   "beat": 1,
+   "carrier": 300,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0035",
+   "name": "Binaurális 300/302 Hz (Δ2)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    300,
+    302
+   ],
+   "beat": 2,
+   "carrier": 300,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0036",
+   "name": "Binaurális 300/303 Hz (Δ3)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    300,
+    303
+   ],
+   "beat": 3,
+   "carrier": 300,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0037",
+   "name": "Binaurális 300/304 Hz (Δ4)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    300,
+    304
+   ],
+   "beat": 4,
+   "carrier": 300,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0038",
+   "name": "Binaurális 300/305 Hz (Δ5)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    300,
+    305
+   ],
+   "beat": 5,
+   "carrier": 300,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0039",
+   "name": "Binaurális 300/306 Hz (Δ6)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    300,
+    306
+   ],
+   "beat": 6,
+   "carrier": 300,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0040",
+   "name": "Binaurális 300/307 Hz (Δ7)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    300,
+    307
+   ],
+   "beat": 7,
+   "carrier": 300,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0041",
+   "name": "Binaurális 300/308 Hz (Δ8)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    300,
+    308
+   ],
+   "beat": 8,
+   "carrier": 300,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0042",
+   "name": "Binaurális 300/310 Hz (Δ10)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    300,
+    310
+   ],
+   "beat": 10,
+   "carrier": 300,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0043",
+   "name": "Binaurális 300/312 Hz (Δ12)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    300,
+    312
+   ],
+   "beat": 12,
+   "carrier": 300,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0044",
+   "name": "Binaurális 300/320 Hz (Δ20)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    300,
+    320
+   ],
+   "beat": 20,
+   "carrier": 300,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0045",
+   "name": "Binaurális 300/330 Hz (Δ30)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    300,
+    330
+   ],
+   "beat": 30,
+   "carrier": 300,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0046",
+   "name": "Binaurális 300/340 Hz (Δ40)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    300,
+    340
+   ],
+   "beat": 40,
+   "carrier": 300,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0047",
+   "name": "Binaurális 400/401 Hz (Δ1)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    400,
+    401
+   ],
+   "beat": 1,
+   "carrier": 400,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0048",
+   "name": "Binaurális 400/402 Hz (Δ2)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    400,
+    402
+   ],
+   "beat": 2,
+   "carrier": 400,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0049",
+   "name": "Binaurális 400/403 Hz (Δ3)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    400,
+    403
+   ],
+   "beat": 3,
+   "carrier": 400,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0050",
+   "name": "Binaurális 400/404 Hz (Δ4)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    400,
+    404
+   ],
+   "beat": 4,
+   "carrier": 400,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0051",
+   "name": "Binaurális 400/405 Hz (Δ5)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    400,
+    405
+   ],
+   "beat": 5,
+   "carrier": 400,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0052",
+   "name": "Binaurális 400/406 Hz (Δ6)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    400,
+    406
+   ],
+   "beat": 6,
+   "carrier": 400,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0053",
+   "name": "Binaurális 400/407 Hz (Δ7)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    400,
+    407
+   ],
+   "beat": 7,
+   "carrier": 400,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0054",
+   "name": "Binaurális 400/408 Hz (Δ8)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    400,
+    408
+   ],
+   "beat": 8,
+   "carrier": 400,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0055",
+   "name": "Binaurális 400/410 Hz (Δ10)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    400,
+    410
+   ],
+   "beat": 10,
+   "carrier": 400,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0056",
+   "name": "Binaurális 400/412 Hz (Δ12)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    400,
+    412
+   ],
+   "beat": 12,
+   "carrier": 400,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0057",
+   "name": "Binaurális 400/420 Hz (Δ20)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    400,
+    420
+   ],
+   "beat": 20,
+   "carrier": 400,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0058",
+   "name": "Binaurális 400/430 Hz (Δ30)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    400,
+    430
+   ],
+   "beat": 30,
+   "carrier": 400,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0059",
+   "name": "Binaurális 400/440 Hz (Δ40)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    400,
+    440
+   ],
+   "beat": 40,
+   "carrier": 400,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0060",
+   "name": "Binaurális 500/501 Hz (Δ1)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    500,
+    501
+   ],
+   "beat": 1,
+   "carrier": 500,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0061",
+   "name": "Binaurális 500/502 Hz (Δ2)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    500,
+    502
+   ],
+   "beat": 2,
+   "carrier": 500,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0062",
+   "name": "Binaurális 500/503 Hz (Δ3)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    500,
+    503
+   ],
+   "beat": 3,
+   "carrier": 500,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0063",
+   "name": "Binaurális 500/504 Hz (Δ4)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    500,
+    504
+   ],
+   "beat": 4,
+   "carrier": 500,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0064",
+   "name": "Binaurális 500/505 Hz (Δ5)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    500,
+    505
+   ],
+   "beat": 5,
+   "carrier": 500,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0065",
+   "name": "Binaurális 500/506 Hz (Δ6)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    500,
+    506
+   ],
+   "beat": 6,
+   "carrier": 500,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0066",
+   "name": "Binaurális 500/507 Hz (Δ7)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    500,
+    507
+   ],
+   "beat": 7,
+   "carrier": 500,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0067",
+   "name": "Binaurális 500/508 Hz (Δ8)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    500,
+    508
+   ],
+   "beat": 8,
+   "carrier": 500,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0068",
+   "name": "Binaurális 500/510 Hz (Δ10)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    500,
+    510
+   ],
+   "beat": 10,
+   "carrier": 500,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0069",
+   "name": "Binaurális 500/512 Hz (Δ12)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    500,
+    512
+   ],
+   "beat": 12,
+   "carrier": 500,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0070",
+   "name": "Binaurális 500/520 Hz (Δ20)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    500,
+    520
+   ],
+   "beat": 20,
+   "carrier": 500,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0071",
+   "name": "Binaurális 500/530 Hz (Δ30)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    500,
+    530
+   ],
+   "beat": 30,
+   "carrier": 500,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0072",
+   "name": "Binaurális 500/540 Hz (Δ40)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    500,
+    540
+   ],
+   "beat": 40,
+   "carrier": 500,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0073",
+   "name": "Binaurális 600/601 Hz (Δ1)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    600,
+    601
+   ],
+   "beat": 1,
+   "carrier": 600,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0074",
+   "name": "Binaurális 600/602 Hz (Δ2)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    600,
+    602
+   ],
+   "beat": 2,
+   "carrier": 600,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0075",
+   "name": "Binaurális 600/603 Hz (Δ3)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    600,
+    603
+   ],
+   "beat": 3,
+   "carrier": 600,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0076",
+   "name": "Binaurális 600/604 Hz (Δ4)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    600,
+    604
+   ],
+   "beat": 4,
+   "carrier": 600,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0077",
+   "name": "Binaurális 600/605 Hz (Δ5)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    600,
+    605
+   ],
+   "beat": 5,
+   "carrier": 600,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0078",
+   "name": "Binaurális 600/606 Hz (Δ6)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    600,
+    606
+   ],
+   "beat": 6,
+   "carrier": 600,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0079",
+   "name": "Binaurális 600/607 Hz (Δ7)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    600,
+    607
+   ],
+   "beat": 7,
+   "carrier": 600,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0080",
+   "name": "Binaurális 600/608 Hz (Δ8)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    600,
+    608
+   ],
+   "beat": 8,
+   "carrier": 600,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0081",
+   "name": "Binaurális 600/610 Hz (Δ10)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    600,
+    610
+   ],
+   "beat": 10,
+   "carrier": 600,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0082",
+   "name": "Binaurális 600/612 Hz (Δ12)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    600,
+    612
+   ],
+   "beat": 12,
+   "carrier": 600,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0083",
+   "name": "Binaurális 600/620 Hz (Δ20)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    600,
+    620
+   ],
+   "beat": 20,
+   "carrier": 600,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0084",
+   "name": "Binaurális 600/630 Hz (Δ30)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    600,
+    630
+   ],
+   "beat": 30,
+   "carrier": 600,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0085",
+   "name": "Binaurális 600/640 Hz (Δ40)",
+   "category": "Binaurális",
+   "subcategory": "Binaural laboratory examples",
+   "mode": "binaural",
+   "hz": [
+    600,
+    640
+   ],
+   "beat": 40,
+   "carrier": 600,
+   "mod": null,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Saját generált tesztparaméter; a két fül elkülönítése kell; EEG-sávcímkék nem igazolják az agyhullámok kényszerített változását."
+  },
+  {
+   "id": "R429X-0086",
+   "name": "AM 0.5 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 0.5,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0087",
+   "name": "AM 0.5 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 0.5,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0088",
+   "name": "AM 1 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 1,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0089",
+   "name": "AM 1 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 1,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0090",
+   "name": "AM 2 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 2,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0091",
+   "name": "AM 2 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 2,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0092",
+   "name": "AM 4 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 4,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0093",
+   "name": "AM 4 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 4,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0094",
+   "name": "AM 6 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 6,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0095",
+   "name": "AM 6 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 6,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0096",
+   "name": "AM 7.83 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 7.83,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0097",
+   "name": "AM 7.83 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 7.83,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0098",
+   "name": "AM 8 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 8,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0099",
+   "name": "AM 8 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 8,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0100",
+   "name": "AM 10 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 10,
+   "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/k151834.pdf",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0101",
+   "name": "AM 10 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 10,
+   "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/k151834.pdf",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0102",
+   "name": "AM 12 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 12,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0103",
+   "name": "AM 12 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 12,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0104",
+   "name": "AM 15 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 15,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0105",
+   "name": "AM 15 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 15,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0106",
+   "name": "AM 20 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 20,
+   "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/k151834.pdf",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0107",
+   "name": "AM 20 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 20,
+   "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/k151834.pdf",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0108",
+   "name": "AM 25 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 25,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0109",
+   "name": "AM 25 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 25,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0110",
+   "name": "AM 30 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 30,
+   "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/k151834.pdf",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0111",
+   "name": "AM 30 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 30,
+   "source": "https://www.accessdata.fda.gov/cdrh_docs/pdf15/k151834.pdf",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0112",
+   "name": "AM 33 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 33,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0113",
+   "name": "AM 33 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 33,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0114",
+   "name": "AM 40 Hz / 220 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 40,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0115",
+   "name": "AM 40 Hz / 440 Hz vivő",
+   "category": "AM / pulzáló",
+   "subcategory": "Amplitúdómodulált hang – teszt",
+   "mode": "am",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 40,
+   "source": "https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.35
+   },
+   "notes": "Saját audio-modulációs teszt, NEM BEMER/PEMF jel és nem gyógyászati reprodukció."
+  },
+  {
+   "id": "R429X-0116",
+   "name": "Izokronikus 1 Hz / 220 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 1,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0117",
+   "name": "Izokronikus 1 Hz / 440 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 1,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0118",
+   "name": "Izokronikus 2 Hz / 220 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 2,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0119",
+   "name": "Izokronikus 2 Hz / 440 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 2,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0120",
+   "name": "Izokronikus 3 Hz / 220 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 3,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0121",
+   "name": "Izokronikus 3 Hz / 440 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 3,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0122",
+   "name": "Izokronikus 4 Hz / 220 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 4,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0123",
+   "name": "Izokronikus 4 Hz / 440 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 4,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0124",
+   "name": "Izokronikus 5 Hz / 220 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 5,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0125",
+   "name": "Izokronikus 5 Hz / 440 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 5,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0126",
+   "name": "Izokronikus 6 Hz / 220 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 6,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0127",
+   "name": "Izokronikus 6 Hz / 440 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 6,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0128",
+   "name": "Izokronikus 7 Hz / 220 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 7,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0129",
+   "name": "Izokronikus 7 Hz / 440 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 7,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0130",
+   "name": "Izokronikus 8 Hz / 220 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 8,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0131",
+   "name": "Izokronikus 8 Hz / 440 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 8,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0132",
+   "name": "Izokronikus 10 Hz / 220 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 10,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0133",
+   "name": "Izokronikus 10 Hz / 440 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 10,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0134",
+   "name": "Izokronikus 12 Hz / 220 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 12,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0135",
+   "name": "Izokronikus 12 Hz / 440 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 12,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0136",
+   "name": "Izokronikus 20 Hz / 220 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 20,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0137",
+   "name": "Izokronikus 20 Hz / 440 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 20,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0138",
+   "name": "Izokronikus 30 Hz / 220 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    220
+   ],
+   "beat": null,
+   "carrier": 220,
+   "mod": 30,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0139",
+   "name": "Izokronikus 30 Hz / 440 Hz",
+   "category": "Izokronikus",
+   "subcategory": "Isochronic laboratory examples",
+   "mode": "isochronic",
+   "hz": [
+    440
+   ],
+   "beat": null,
+   "carrier": 440,
+   "mod": 30,
+   "source": "https://github.com/neelkamath/binaural-beats-dataset",
+   "origin": "derived_test",
+   "params": {
+    "mod_depth_max": 0.5
+   },
+   "notes": "Saját konfiguráció, limitált modulációmélység; az egészségügyi hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0140",
+   "name": "C4 A=432 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    256.869
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0141",
+   "name": "C#4 A=432 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    272.143
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0142",
+   "name": "D4 A=432 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    288.325
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0143",
+   "name": "D#4 A=432 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    305.47
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0144",
+   "name": "E4 A=432 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    323.634
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0145",
+   "name": "F4 A=432 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    342.879
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0146",
+   "name": "F#4 A=432 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    363.267
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0147",
+   "name": "G4 A=432 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    384.868
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0148",
+   "name": "G#4 A=432 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    407.754
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0149",
+   "name": "A4 A=432 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    432.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0150",
+   "name": "A#4 A=432 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    457.688
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0151",
+   "name": "B4 A=432 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    484.904
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0152",
+   "name": "C4 A=440 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    261.626
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.iso.org/standard/3601.html",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0153",
+   "name": "C#4 A=440 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    277.183
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.iso.org/standard/3601.html",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0154",
+   "name": "D4 A=440 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    293.665
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.iso.org/standard/3601.html",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0155",
+   "name": "D#4 A=440 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    311.127
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.iso.org/standard/3601.html",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0156",
+   "name": "E4 A=440 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    329.628
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.iso.org/standard/3601.html",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0157",
+   "name": "F4 A=440 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    349.228
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.iso.org/standard/3601.html",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0158",
+   "name": "F#4 A=440 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    369.994
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.iso.org/standard/3601.html",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0159",
+   "name": "G4 A=440 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    391.995
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.iso.org/standard/3601.html",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0160",
+   "name": "G#4 A=440 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    415.305
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.iso.org/standard/3601.html",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0161",
+   "name": "A4 A=440 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    440.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.iso.org/standard/3601.html",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0162",
+   "name": "A#4 A=440 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    466.164
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.iso.org/standard/3601.html",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0163",
+   "name": "B4 A=440 Hz",
+   "category": "Zenei hangolások",
+   "subcategory": "Zenei hangolás",
+   "mode": "sine",
+   "hz": [
+    493.883
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://www.iso.org/standard/3601.html",
+   "origin": "calculated",
+   "params": {},
+   "notes": "12-TET egyenletes temperálás; A=432 alternatív hangolási referencia, különleges terápiás hatás nem igazolt."
+  },
+  {
+   "id": "R429X-0164",
+   "name": "Tiszta dúr 128 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    128,
+    160.0,
+    192.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, nagyterc, kvint."
+  },
+  {
+   "id": "R429X-0165",
+   "name": "Tiszta moll 128 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    128,
+    153.6,
+    192.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, kisterc, kvint."
+  },
+  {
+   "id": "R429X-0166",
+   "name": "Tiszta dúr 136.1 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    136.1,
+    170.125,
+    204.15
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, nagyterc, kvint."
+  },
+  {
+   "id": "R429X-0167",
+   "name": "Tiszta moll 136.1 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    136.1,
+    163.32,
+    204.15
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, kisterc, kvint."
+  },
+  {
+   "id": "R429X-0168",
+   "name": "Tiszta dúr 174 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    174,
+    217.5,
+    261.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, nagyterc, kvint."
+  },
+  {
+   "id": "R429X-0169",
+   "name": "Tiszta moll 174 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    174,
+    208.8,
+    261.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, kisterc, kvint."
+  },
+  {
+   "id": "R429X-0170",
+   "name": "Tiszta dúr 220 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    220,
+    275.0,
+    330.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, nagyterc, kvint."
+  },
+  {
+   "id": "R429X-0171",
+   "name": "Tiszta moll 220 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    220,
+    264.0,
+    330.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, kisterc, kvint."
+  },
+  {
+   "id": "R429X-0172",
+   "name": "Tiszta dúr 256 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    256,
+    320.0,
+    384.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, nagyterc, kvint."
+  },
+  {
+   "id": "R429X-0173",
+   "name": "Tiszta moll 256 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    256,
+    307.2,
+    384.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, kisterc, kvint."
+  },
+  {
+   "id": "R429X-0174",
+   "name": "Tiszta dúr 432 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    432,
+    540.0,
+    648.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, nagyterc, kvint."
+  },
+  {
+   "id": "R429X-0175",
+   "name": "Tiszta moll 432 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    432,
+    518.4,
+    648.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, kisterc, kvint."
+  },
+  {
+   "id": "R429X-0176",
+   "name": "Tiszta dúr 440 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    440,
+    550.0,
+    660.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, nagyterc, kvint."
+  },
+  {
+   "id": "R429X-0177",
+   "name": "Tiszta moll 440 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    440,
+    528.0,
+    660.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, kisterc, kvint."
+  },
+  {
+   "id": "R429X-0178",
+   "name": "Tiszta dúr 528 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    528,
+    660.0,
+    792.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, nagyterc, kvint."
+  },
+  {
+   "id": "R429X-0179",
+   "name": "Tiszta moll 528 Hz",
+   "category": "Harmóniák",
+   "subcategory": "Harmónia / akkord",
+   "mode": "multi_sine",
+   "hz": [
+    528,
+    633.6,
+    792.0
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "limit_voice_count": 5
+   },
+   "notes": "Saját zenei tesztprofil: alaphang, kisterc, kvint."
+  },
+  {
+   "id": "R429X-0180",
+   "name": "Fehér zaj",
+   "category": "Zajok",
+   "subcategory": "Zajgenerálás",
+   "mode": "white_noise",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Valós idejű digitális generátor; szint-, és hangszóró-kompatibilitási teszt szükséges."
+  },
+  {
+   "id": "R429X-0181",
+   "name": "Rózsaszín zaj",
+   "category": "Zajok",
+   "subcategory": "Zajgenerálás",
+   "mode": "pink_noise",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Valós idejű digitális generátor; szint-, és hangszóró-kompatibilitási teszt szükséges."
+  },
+  {
+   "id": "R429X-0182",
+   "name": "Barna zaj",
+   "category": "Zajok",
+   "subcategory": "Zajgenerálás",
+   "mode": "brown_noise",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Valós idejű digitális generátor; szint-, és hangszóró-kompatibilitási teszt szükséges."
+  },
+  {
+   "id": "R429X-0183",
+   "name": "Kék zaj",
+   "category": "Zajok",
+   "subcategory": "Zajgenerálás",
+   "mode": "blue_noise",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Valós idejű digitális generátor; szint-, és hangszóró-kompatibilitási teszt szükséges."
+  },
+  {
+   "id": "R429X-0184",
+   "name": "Lila zaj",
+   "category": "Zajok",
+   "subcategory": "Zajgenerálás",
+   "mode": "violet_noise",
+   "hz": [],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {},
+   "notes": "Valós idejű digitális generátor; szint-, és hangszóró-kompatibilitási teszt szükséges."
+  },
+  {
+   "id": "R429X-0185",
+   "name": "60–120 Hz / 60s",
+   "category": "Söprések",
+   "subcategory": "Frekvenciasöprés",
+   "mode": "sweep",
+   "hz": [
+    60,
+    120
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "seconds": 60,
+    "sweep": "log",
+    "max_gain": 0.1
+   },
+   "notes": "Saját technikai tesztprogram, nem orvosi program."
+  },
+  {
+   "id": "R429X-0186",
+   "name": "80–400 Hz / 60s",
+   "category": "Söprések",
+   "subcategory": "Frekvenciasöprés",
+   "mode": "sweep",
+   "hz": [
+    80,
+    400
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "seconds": 60,
+    "sweep": "log",
+    "max_gain": 0.1
+   },
+   "notes": "Saját technikai tesztprogram, nem orvosi program."
+  },
+  {
+   "id": "R429X-0187",
+   "name": "100–1000 Hz / 60s",
+   "category": "Söprések",
+   "subcategory": "Frekvenciasöprés",
+   "mode": "sweep",
+   "hz": [
+    100,
+    1000
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "seconds": 60,
+    "sweep": "log",
+    "max_gain": 0.1
+   },
+   "notes": "Saját technikai tesztprogram, nem orvosi program."
+  },
+  {
+   "id": "R429X-0188",
+   "name": "200–2000 Hz / 60s",
+   "category": "Söprések",
+   "subcategory": "Frekvenciasöprés",
+   "mode": "sweep",
+   "hz": [
+    200,
+    2000
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "seconds": 60,
+    "sweep": "log",
+    "max_gain": 0.1
+   },
+   "notes": "Saját technikai tesztprogram, nem orvosi program."
+  },
+  {
+   "id": "R429X-0189",
+   "name": "400–8000 Hz / 60s",
+   "category": "Söprések",
+   "subcategory": "Frekvenciasöprés",
+   "mode": "sweep",
+   "hz": [
+    400,
+    8000
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "seconds": 60,
+    "sweep": "log",
+    "max_gain": 0.1
+   },
+   "notes": "Saját technikai tesztprogram, nem orvosi program."
+  },
+  {
+   "id": "R429X-0190",
+   "name": "500–10000 Hz / 60s",
+   "category": "Söprések",
+   "subcategory": "Frekvenciasöprés",
+   "mode": "sweep",
+   "hz": [
+    500,
+    10000
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "",
+   "origin": "derived_test",
+   "params": {
+    "seconds": 60,
+    "sweep": "log",
+    "max_gain": 0.1
+   },
+   "notes": "Saját technikai tesztprogram, nem orvosi program."
+  },
+  {
+   "id": "R429SR-001",
+   "name": "Schumann SR1 – 7,83 Hz · AM",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR1 (ELF → audio)",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 7.83,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 7.83
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429SR-002",
+   "name": "Schumann SR1 – 7,83 Hz · Binaurális",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR1 (ELF → audio)",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 7.83,
+   "carrier": 220,
+   "mod": null,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 7.83
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Kulon bal/jobb fulcsatorna szukseges."
+  },
+  {
+   "id": "R429SR-003",
+   "name": "Schumann SR1 – 7,83 Hz · Izokronikus",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR1 (ELF → audio)",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 7.83,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 7.83
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429SR-004",
+   "name": "Schumann SR2 – 14,3 Hz · AM",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR2 (ELF → audio)",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 14.3,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 14.3
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429SR-005",
+   "name": "Schumann SR2 – 14,3 Hz · Binaurális",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR2 (ELF → audio)",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 14.3,
+   "carrier": 220,
+   "mod": null,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 14.3
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Kulon bal/jobb fulcsatorna szukseges."
+  },
+  {
+   "id": "R429SR-006",
+   "name": "Schumann SR2 – 14,3 Hz · Izokronikus",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR2 (ELF → audio)",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 14.3,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 14.3
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429SR-007",
+   "name": "Schumann SR3 – 20,8 Hz · AM",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR3 (ELF → audio)",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 20.8,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 20.8
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429SR-008",
+   "name": "Schumann SR3 – 20,8 Hz · Binaurális",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR3 (ELF → audio)",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 20.8,
+   "carrier": 220,
+   "mod": null,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 20.8
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Kulon bal/jobb fulcsatorna szukseges."
+  },
+  {
+   "id": "R429SR-009",
+   "name": "Schumann SR3 – 20,8 Hz · Izokronikus",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR3 (ELF → audio)",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 20.8,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 20.8
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429SR-010",
+   "name": "Schumann SR4 – 27,3 Hz · AM",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR4 (ELF → audio)",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 27.3,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 27.3
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429SR-011",
+   "name": "Schumann SR4 – 27,3 Hz · Binaurális",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR4 (ELF → audio)",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 27.3,
+   "carrier": 220,
+   "mod": null,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 27.3
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Kulon bal/jobb fulcsatorna szukseges."
+  },
+  {
+   "id": "R429SR-012",
+   "name": "Schumann SR4 – 27,3 Hz · Izokronikus",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR4 (ELF → audio)",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 27.3,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 27.3
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429SR-013",
+   "name": "Schumann SR5 – 33,8 Hz · AM",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR5 (ELF → audio)",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 33.8,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 33.8
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429SR-014",
+   "name": "Schumann SR5 – 33,8 Hz · Binaurális",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR5 (ELF → audio)",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 33.8,
+   "carrier": 220,
+   "mod": null,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 33.8
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Kulon bal/jobb fulcsatorna szukseges."
+  },
+  {
+   "id": "R429SR-015",
+   "name": "Schumann SR5 – 33,8 Hz · Izokronikus",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR5 (ELF → audio)",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 33.8,
+   "source": "https://doi.org/10.1029/2011GL049668",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 33.8
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429SR-016",
+   "name": "Schumann SR6 – 39,0 Hz · AM",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR6 (ELF → audio)",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 39.0,
+   "source": "https://doi.org/10.1029/2006JA011726",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 39.0
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429SR-017",
+   "name": "Schumann SR6 – 39,0 Hz · Binaurális",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR6 (ELF → audio)",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 39.0,
+   "carrier": 220,
+   "mod": null,
+   "source": "https://doi.org/10.1029/2006JA011726",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 39.0
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Kulon bal/jobb fulcsatorna szukseges."
+  },
+  {
+   "id": "R429SR-018",
+   "name": "Schumann SR6 – 39,0 Hz · Izokronikus",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR6 (ELF → audio)",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 39.0,
+   "source": "https://doi.org/10.1029/2006JA011726",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 39.0
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429SR-019",
+   "name": "Schumann SR7 – 45,0 Hz · AM",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR7 (ELF → audio)",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 45.0,
+   "source": "https://noosphere.princeton.edu/papers/tech/Schumman.resonances.health.pdf",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 45.0
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429SR-020",
+   "name": "Schumann SR7 – 45,0 Hz · Binaurális",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR7 (ELF → audio)",
+   "mode": "binaural",
+   "hz": [],
+   "beat": 45.0,
+   "carrier": 220,
+   "mod": null,
+   "source": "https://noosphere.princeton.edu/papers/tech/Schumman.resonances.health.pdf",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 45.0
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Kulon bal/jobb fulcsatorna szukseges."
+  },
+  {
+   "id": "R429SR-021",
+   "name": "Schumann SR7 – 45,0 Hz · Izokronikus",
+   "category": "Schumann-rezonanciák",
+   "subcategory": "SR7 (ELF → audio)",
+   "mode": "isochronic",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 45.0,
+   "source": "https://noosphere.princeton.edu/papers/tech/Schumman.resonances.health.pdf",
+   "origin": "published geophysical mode, AUDIO TRANSLATION is engineer-derived",
+   "params": {
+    "experimental_audio_only": true,
+    "recommended_duration_min": null,
+    "light": "static_only_no_strobe",
+    "nominal_elf_mode_hz": 45.0
+   },
+   "notes": "Az SR-frekvencia hallhato vivohang modulacios sebessegekent vagy ket sztereo csatorna kulonbsegekent szerepel; nem a Fold elektromagneses terenak reprodukcioja, nem igazolt terapia. Az RGBW fenyben NINCS ilyen frekvenciaju villogtatas."
+  },
+  {
+   "id": "R429FR-001",
+   "name": "Ion-Alfvén / 0,5 Hz AM",
+   "category": "Ionoszféra és Alfvén",
+   "subcategory": "Kísérleti hangfordítás",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 0.5,
+   "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015ja021532",
+   "origin": "Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám",
+   "params": {
+    "experimental_audio_only": true,
+    "origin_type": "measured_band_derived_example",
+    "amplitude_depth_max": 0.25,
+    "light": "static_or_slow_no_strobe",
+    "recommended_duration_min": null,
+    "health_effect_verified": false
+   },
+   "notes": "Az eredeti fizikai/élettani jelenség nem reprodukálható akusztikus AM-mel. A kiválasztott modulációs szám adott sávon belüli tesztpont, nem univerzális rezonancia."
+  },
+  {
+   "id": "R429FR-002",
+   "name": "Ion-Alfvén / 2 Hz AM",
+   "category": "Ionoszféra és Alfvén",
+   "subcategory": "Kísérleti hangfordítás",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 2,
+   "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015ja021532",
+   "origin": "Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám",
+   "params": {
+    "experimental_audio_only": true,
+    "origin_type": "measured_band_derived_example",
+    "amplitude_depth_max": 0.25,
+    "light": "static_or_slow_no_strobe",
+    "recommended_duration_min": null,
+    "health_effect_verified": false
+   },
+   "notes": "Az eredeti fizikai/élettani jelenség nem reprodukálható akusztikus AM-mel. A kiválasztott modulációs szám adott sávon belüli tesztpont, nem univerzális rezonancia."
+  },
+  {
+   "id": "R429FR-003",
+   "name": "Geomágneses Pc1 / 1 Hz",
+   "category": "Geomágneses pulzációk",
+   "subcategory": "Kísérleti hangfordítás",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 1,
+   "source": "https://iaga-aiga.org/resolutions/res13-63/?lang=en",
+   "origin": "Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám",
+   "params": {
+    "experimental_audio_only": true,
+    "origin_type": "measured_band_derived_example",
+    "amplitude_depth_max": 0.25,
+    "light": "static_or_slow_no_strobe",
+    "recommended_duration_min": null,
+    "health_effect_verified": false
+   },
+   "notes": "Az eredeti fizikai/élettani jelenség nem reprodukálható akusztikus AM-mel. A kiválasztott modulációs szám adott sávon belüli tesztpont, nem univerzális rezonancia."
+  },
+  {
+   "id": "R429FR-004",
+   "name": "Geomágneses Pc2 / 0,15 Hz",
+   "category": "Geomágneses pulzációk",
+   "subcategory": "Kísérleti hangfordítás",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 0.15,
+   "source": "https://iaga-aiga.org/resolutions/res13-63/?lang=en",
+   "origin": "Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám",
+   "params": {
+    "experimental_audio_only": true,
+    "origin_type": "measured_band_derived_example",
+    "amplitude_depth_max": 0.25,
+    "light": "static_or_slow_no_strobe",
+    "recommended_duration_min": null,
+    "health_effect_verified": false
+   },
+   "notes": "Az eredeti fizikai/élettani jelenség nem reprodukálható akusztikus AM-mel. A kiválasztott modulációs szám adott sávon belüli tesztpont, nem univerzális rezonancia."
+  },
+  {
+   "id": "R429FR-005",
+   "name": "Geomágneses Pc3 / 0,05 Hz",
+   "category": "Geomágneses pulzációk",
+   "subcategory": "Kísérleti hangfordítás",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 0.05,
+   "source": "https://iaga-aiga.org/resolutions/res13-63/?lang=en",
+   "origin": "Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám",
+   "params": {
+    "experimental_audio_only": true,
+    "origin_type": "measured_band_derived_example",
+    "amplitude_depth_max": 0.25,
+    "light": "static_or_slow_no_strobe",
+    "recommended_duration_min": null,
+    "health_effect_verified": false
+   },
+   "notes": "Az eredeti fizikai/élettani jelenség nem reprodukálható akusztikus AM-mel. A kiválasztott modulációs szám adott sávon belüli tesztpont, nem univerzális rezonancia."
+  },
+  {
+   "id": "R429FR-006",
+   "name": "Geomágneses Pc4 / 0,01 Hz",
+   "category": "Geomágneses pulzációk",
+   "subcategory": "Kísérleti hangfordítás",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 0.01,
+   "source": "https://iaga-aiga.org/resolutions/res13-63/?lang=en",
+   "origin": "Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám",
+   "params": {
+    "experimental_audio_only": true,
+    "origin_type": "measured_band_derived_example",
+    "amplitude_depth_max": 0.25,
+    "light": "static_or_slow_no_strobe",
+    "recommended_duration_min": null,
+    "health_effect_verified": false
+   },
+   "notes": "Az eredeti fizikai/élettani jelenség nem reprodukálható akusztikus AM-mel. A kiválasztott modulációs szám adott sávon belüli tesztpont, nem univerzális rezonancia."
+  },
+  {
+   "id": "R429FR-007",
+   "name": "Óceáni mikroszeizmus / primer 0,07 Hz",
+   "category": "Óceáni rezgések",
+   "subcategory": "Kísérleti hangfordítás",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 0.07,
+   "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020GC009085",
+   "origin": "Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám",
+   "params": {
+    "experimental_audio_only": true,
+    "origin_type": "measured_band_derived_example",
+    "amplitude_depth_max": 0.25,
+    "light": "static_or_slow_no_strobe",
+    "recommended_duration_min": null,
+    "health_effect_verified": false
+   },
+   "notes": "Az eredeti fizikai/élettani jelenség nem reprodukálható akusztikus AM-mel. A kiválasztott modulációs szám adott sávon belüli tesztpont, nem univerzális rezonancia."
+  },
+  {
+   "id": "R429FR-008",
+   "name": "Óceáni mikroszeizmus / szekunder 0,17 Hz",
+   "category": "Óceáni rezgések",
+   "subcategory": "Kísérleti hangfordítás",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 0.17,
+   "source": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020GC009085",
+   "origin": "Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám",
+   "params": {
+    "experimental_audio_only": true,
+    "origin_type": "measured_band_derived_example",
+    "amplitude_depth_max": 0.25,
+    "light": "static_or_slow_no_strobe",
+    "recommended_duration_min": null,
+    "health_effect_verified": false
+   },
+   "notes": "Az eredeti fizikai/élettani jelenség nem reprodukálható akusztikus AM-mel. A kiválasztott modulációs szám adott sávon belüli tesztpont, nem univerzális rezonancia."
+  },
+  {
+   "id": "R429FR-009",
+   "name": "Lassú légzés / 0,10 Hz = 6/min",
+   "category": "Élettani ritmusok",
+   "subcategory": "Kísérleti hangfordítás",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 220,
+   "mod": 0.1,
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13477148/",
+   "origin": "Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám",
+   "params": {
+    "experimental_audio_only": true,
+    "origin_type": "pace_reference_derived_audio",
+    "amplitude_depth_max": 0.25,
+    "light": "static_or_slow_no_strobe",
+    "recommended_duration_min": null,
+    "health_effect_verified": false
+   },
+   "notes": "Az eredeti fizikai/élettani jelenség nem reprodukálható akusztikus AM-mel. A kiválasztott modulációs szám adott sávon belüli tesztpont, nem univerzális rezonancia."
+  },
+  {
+   "id": "R429FR-010",
+   "name": "Hangstimuláció / 20 Hz AM",
+   "category": "Hangstimulációs kutatás",
+   "subcategory": "Kísérleti hangfordítás",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 400,
+   "mod": 20,
+   "source": "https://pubmed.ncbi.nlm.nih.gov/40860215/",
+   "origin": "Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám",
+   "params": {
+    "experimental_audio_only": true,
+    "origin_type": "research_protocol_derived_audio",
+    "amplitude_depth_max": 0.25,
+    "light": "static_or_slow_no_strobe",
+    "recommended_duration_min": null,
+    "health_effect_verified": false
+   },
+   "notes": "Az eredeti fizikai/élettani jelenség nem reprodukálható akusztikus AM-mel. A kiválasztott modulációs szám adott sávon belüli tesztpont, nem univerzális rezonancia."
+  },
+  {
+   "id": "R429FR-011",
+   "name": "Hangstimuláció / 40 Hz AM",
+   "category": "Hangstimulációs kutatás",
+   "subcategory": "Kísérleti hangfordítás",
+   "mode": "am",
+   "hz": [],
+   "beat": null,
+   "carrier": 400,
+   "mod": 40,
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8448709/",
+   "origin": "Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám",
+   "params": {
+    "experimental_audio_only": true,
+    "origin_type": "research_protocol_derived_audio",
+    "amplitude_depth_max": 0.25,
+    "light": "static_or_slow_no_strobe",
+    "recommended_duration_min": null,
+    "health_effect_verified": false
+   },
+   "notes": "Az eredeti fizikai/élettani jelenség nem reprodukálható akusztikus AM-mel. A kiválasztott modulációs szám adott sávon belüli tesztpont, nem univerzális rezonancia."
+  },
+  {
+   "id": "R429FR-012",
+   "name": "Magnetoszférikus chorus – szintetikus söprés",
+   "category": "Magnetoszférikus rádióhullámok",
+   "subcategory": "Űrhang-szimuláció",
+   "mode": "sweep",
+   "hz": [
+    400,
+    3000
+   ],
+   "beat": null,
+   "carrier": null,
+   "mod": null,
+   "source": "https://ntrs.nasa.gov/citations/20040171605",
+   "origin": "NASA-tartományból saját tervezett szintetikus söprés, nem valódi felvétel",
+   "params": {
+    "experimental_audio_only": true,
+    "duration_s": 15,
+    "repeat": false,
+    "light": "static_or_slow_no_strobe",
+    "health_effect_verified": false
+   },
+   "notes": "Csak illusztratív hangszintézis, nem a NASA mért hullámalakjának reprodukciója."
+  }
+ ]
+}

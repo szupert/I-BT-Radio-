@@ -1,0 +1,13 @@
+﻿id,name,category,mode,carrier_hz,mod_hz,source,origin_status
+R429FR-001,"Ion-Alfvén / 0,5 Hz AM",Ionoszféra és Alfvén,am,220,0.5,https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015ja021532,Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám
+R429FR-002,Ion-Alfvén / 2 Hz AM,Ionoszféra és Alfvén,am,220,2,https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015ja021532,Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám
+R429FR-003,Geomágneses Pc1 / 1 Hz,Geomágneses pulzációk,am,220,1,https://iaga-aiga.org/resolutions/res13-63/?lang=en,Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám
+R429FR-004,"Geomágneses Pc2 / 0,15 Hz",Geomágneses pulzációk,am,220,0.15,https://iaga-aiga.org/resolutions/res13-63/?lang=en,Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám
+R429FR-005,"Geomágneses Pc3 / 0,05 Hz",Geomágneses pulzációk,am,220,0.05,https://iaga-aiga.org/resolutions/res13-63/?lang=en,Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám
+R429FR-006,"Geomágneses Pc4 / 0,01 Hz",Geomágneses pulzációk,am,220,0.01,https://iaga-aiga.org/resolutions/res13-63/?lang=en,Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám
+R429FR-007,"Óceáni mikroszeizmus / primer 0,07 Hz",Óceáni rezgések,am,220,0.07,https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020GC009085,Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám
+R429FR-008,"Óceáni mikroszeizmus / szekunder 0,17 Hz",Óceáni rezgések,am,220,0.17,https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020GC009085,Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám
+R429FR-009,"Lassú légzés / 0,10 Hz = 6/min",Élettani ritmusok,am,220,0.1,https://pmc.ncbi.nlm.nih.gov/articles/PMC13477148/,Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám
+R429FR-010,Hangstimuláció / 20 Hz AM,Hangstimulációs kutatás,am,400,20,https://pubmed.ncbi.nlm.nih.gov/40860215/,Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám
+R429FR-011,Hangstimuláció / 40 Hz AM,Hangstimulációs kutatás,am,400,40,https://pmc.ncbi.nlm.nih.gov/articles/PMC8448709/,Mért/kutatott tartományból tervezett audio-demó; maga a hang NEM mért természetes hullám
+R429FR-012,Magnetoszférikus chorus – szintetikus söprés,Magnetoszférikus rádióhullámok,sweep,,,https://ntrs.nasa.gov/citations/20040171605,"NASA-tartományból saját tervezett szintetikus söprés, nem valódi felvétel"

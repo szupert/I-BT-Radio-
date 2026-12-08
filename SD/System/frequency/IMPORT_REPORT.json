@@ -1,0 +1,3631 @@
+{
+  "result": "HOST_STRUCTURAL_IMPORT_NOT_DEVICE_PASS",
+  "profiles": 362,
+  "references": 20,
+  "counts": {
+    "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION": 342,
+    "REFERENCE_ONLY": 20
+  },
+  "profiles_detail": [
+    {
+      "id": "R422-0001",
+      "name": "174 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0002",
+      "name": "285 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0003",
+      "name": "396 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0004",
+      "name": "417 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0005",
+      "name": "528 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0006",
+      "name": "639 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0007",
+      "name": "741 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0008",
+      "name": "852 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0009",
+      "name": "963 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0010",
+      "name": "Sun",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0011",
+      "name": "Earth day",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0012",
+      "name": "Earth year",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0013",
+      "name": "Platonic year",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0014",
+      "name": "Synodic Moon",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0015",
+      "name": "Mercury",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0016",
+      "name": "Venus",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0017",
+      "name": "Mars",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0018",
+      "name": "Jupiter",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0019",
+      "name": "Saturn",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0020",
+      "name": "Uranus",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0021",
+      "name": "Neptune",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0022",
+      "name": "Pluto",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0023",
+      "name": "Root",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0024",
+      "name": "Sacral",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0025",
+      "name": "Solar plexus",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0026",
+      "name": "Heart",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0027",
+      "name": "Throat",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0028",
+      "name": "Third eye",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0029",
+      "name": "Crown",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0030",
+      "name": "C-based just pitch 256",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0031",
+      "name": "C-based just pitch 288",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0032",
+      "name": "C-based just pitch 320",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0033",
+      "name": "C-based just pitch 341.3",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0034",
+      "name": "C-based just pitch 384",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0035",
+      "name": "C-based just pitch 426.7",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0036",
+      "name": "C-based just pitch 480",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0037",
+      "name": "Binaural 0.5 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0038",
+      "name": "Binaural 1 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0039",
+      "name": "Binaural 2 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0040",
+      "name": "Binaural 2.5 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0041",
+      "name": "Binaural 3 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0042",
+      "name": "Binaural 4 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0043",
+      "name": "Binaural 5 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0044",
+      "name": "Binaural 6 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0045",
+      "name": "Binaural 7 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0046",
+      "name": "Binaural 7.83 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0047",
+      "name": "Binaural 8 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0048",
+      "name": "Binaural 10 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0049",
+      "name": "Binaural 12 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0050",
+      "name": "Binaural 15 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0051",
+      "name": "Binaural 20 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0052",
+      "name": "Binaural 25 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0053",
+      "name": "Binaural 30 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0054",
+      "name": "Binaural 40 Hz",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0055",
+      "name": "Isochronic 1 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "INVALID_CARRIER_OR_MODULATION",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0056",
+      "name": "Isochronic 2 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "INVALID_CARRIER_OR_MODULATION",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0057",
+      "name": "Isochronic 2.5 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "INVALID_CARRIER_OR_MODULATION",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0058",
+      "name": "Isochronic 4 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "INVALID_CARRIER_OR_MODULATION",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0059",
+      "name": "Isochronic 6 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "INVALID_CARRIER_OR_MODULATION",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0060",
+      "name": "Isochronic 7.83 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "INVALID_CARRIER_OR_MODULATION",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0061",
+      "name": "Isochronic 8 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "INVALID_CARRIER_OR_MODULATION",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0062",
+      "name": "Isochronic 10 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "INVALID_CARRIER_OR_MODULATION",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0063",
+      "name": "Isochronic 12 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "INVALID_CARRIER_OR_MODULATION",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0064",
+      "name": "Isochronic 15 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "INVALID_CARRIER_OR_MODULATION",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0065",
+      "name": "Isochronic 20 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "INVALID_CARRIER_OR_MODULATION",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0066",
+      "name": "Isochronic 30 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "INVALID_CARRIER_OR_MODULATION",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0067",
+      "name": "Isochronic 40 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "INVALID_CARRIER_OR_MODULATION",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0068",
+      "name": "220 Hz x 2",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0069",
+      "name": "220 Hz x 3",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0070",
+      "name": "220 Hz x 4",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0071",
+      "name": "256 Hz x 2",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0072",
+      "name": "256 Hz x 3",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0073",
+      "name": "256 Hz x 4",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0074",
+      "name": "261.63 Hz x 2",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0075",
+      "name": "261.63 Hz x 3",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0076",
+      "name": "261.63 Hz x 4",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0077",
+      "name": "432 Hz x 2",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0078",
+      "name": "432 Hz x 3",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0079",
+      "name": "432 Hz x 4",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0080",
+      "name": "440 Hz x 2",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0081",
+      "name": "440 Hz x 3",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0082",
+      "name": "440 Hz x 4",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0083",
+      "name": "528 Hz x 2",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0084",
+      "name": "528 Hz x 3",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0085",
+      "name": "528 Hz x 4",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0086",
+      "name": "639 Hz x 2",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0087",
+      "name": "639 Hz x 3",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0088",
+      "name": "639 Hz x 4",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0089",
+      "name": "880 Hz x 2",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0090",
+      "name": "880 Hz x 3",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0091",
+      "name": "880 Hz x 4",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0092",
+      "name": "A4=432 MIDI 60",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0093",
+      "name": "A4=432 MIDI 61",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0094",
+      "name": "A4=432 MIDI 62",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0095",
+      "name": "A4=432 MIDI 63",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0096",
+      "name": "A4=432 MIDI 64",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0097",
+      "name": "A4=432 MIDI 65",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0098",
+      "name": "A4=432 MIDI 66",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0099",
+      "name": "A4=432 MIDI 67",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0100",
+      "name": "A4=432 MIDI 68",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0101",
+      "name": "A4=432 MIDI 69",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0102",
+      "name": "A4=432 MIDI 70",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0103",
+      "name": "A4=432 MIDI 71",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0104",
+      "name": "A4=432 MIDI 72",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0105",
+      "name": "A4=440 MIDI 60",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0106",
+      "name": "A4=440 MIDI 61",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0107",
+      "name": "A4=440 MIDI 62",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0108",
+      "name": "A4=440 MIDI 63",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0109",
+      "name": "A4=440 MIDI 64",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0110",
+      "name": "A4=440 MIDI 65",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0111",
+      "name": "A4=440 MIDI 66",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0112",
+      "name": "A4=440 MIDI 67",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0113",
+      "name": "A4=440 MIDI 68",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0114",
+      "name": "A4=440 MIDI 69",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0115",
+      "name": "A4=440 MIDI 70",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0116",
+      "name": "A4=440 MIDI 71",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0117",
+      "name": "A4=440 MIDI 72",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0118",
+      "name": "White noise",
+      "mode": "noise",
+      "compiled_mode": 5,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0119",
+      "name": "Pink noise",
+      "mode": "noise",
+      "compiled_mode": 6,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0120",
+      "name": "Brown noise",
+      "mode": "noise",
+      "compiled_mode": 7,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0121",
+      "name": "Blue noise",
+      "mode": "noise",
+      "compiled_mode": 8,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0122",
+      "name": "Violet noise",
+      "mode": "noise",
+      "compiled_mode": 9,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0123",
+      "name": "40-200 Hz",
+      "mode": "sweep",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "DIRECT_SUBAUDIBLE_OR_MISSING_FREQUENCY_REFERENCE_ONLY",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0124",
+      "name": "80-800 Hz",
+      "mode": "sweep",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "DIRECT_SUBAUDIBLE_OR_MISSING_FREQUENCY_REFERENCE_ONLY",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0125",
+      "name": "100-1000 Hz",
+      "mode": "sweep",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "DIRECT_SUBAUDIBLE_OR_MISSING_FREQUENCY_REFERENCE_ONLY",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0126",
+      "name": "200-2000 Hz",
+      "mode": "sweep",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "DIRECT_SUBAUDIBLE_OR_MISSING_FREQUENCY_REFERENCE_ONLY",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0127",
+      "name": "400-4000 Hz",
+      "mode": "sweep",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "DIRECT_SUBAUDIBLE_OR_MISSING_FREQUENCY_REFERENCE_ONLY",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0128",
+      "name": "1000-8000 Hz",
+      "mode": "sweep",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "DIRECT_SUBAUDIBLE_OR_MISSING_FREQUENCY_REFERENCE_ONLY",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0129",
+      "name": "80-12000 Hz",
+      "mode": "sweep",
+      "compiled_mode": 255,
+      "status": "REFERENCE_ONLY",
+      "reason": "DIRECT_SUBAUDIBLE_OR_MISSING_FREQUENCY_REFERENCE_ONLY",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0130",
+      "name": "Vital Life Force (independently published)",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0131",
+      "name": "111 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0132",
+      "name": "222 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0133",
+      "name": "333 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0134",
+      "name": "444 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0135",
+      "name": "555 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0136",
+      "name": "666 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0137",
+      "name": "777 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0138",
+      "name": "888 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R422-0139",
+      "name": "999 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0001",
+      "name": "Nap",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0002",
+      "name": "Föld trópusi év",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0003",
+      "name": "Föld szoláris nap",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0004",
+      "name": "Föld sziderikus nap",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0005",
+      "name": "Platón-év",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0006",
+      "name": "Hold szinodikus hónap",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0007",
+      "name": "Hold sziderikus hónap",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0008",
+      "name": "Hold kulmináció",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0009",
+      "name": "Hold meton-ciklus",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0010",
+      "name": "Hold Saros",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0011",
+      "name": "Hold apsis",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0012",
+      "name": "Hold csomópont",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0013",
+      "name": "Merkúr",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0014",
+      "name": "Vénusz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0015",
+      "name": "Mars",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0016",
+      "name": "Jupiter",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0017",
+      "name": "Szaturnusz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0018",
+      "name": "Uránusz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0019",
+      "name": "Neptunusz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0020",
+      "name": "Plútó új táblázat",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0021",
+      "name": "Binaurális 200/201 Hz (Δ1)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0022",
+      "name": "Binaurális 200/202 Hz (Δ2)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0023",
+      "name": "Binaurális 200/203 Hz (Δ3)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0024",
+      "name": "Binaurális 200/204 Hz (Δ4)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0025",
+      "name": "Binaurális 200/205 Hz (Δ5)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0026",
+      "name": "Binaurális 200/206 Hz (Δ6)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0027",
+      "name": "Binaurális 200/207 Hz (Δ7)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0028",
+      "name": "Binaurális 200/208 Hz (Δ8)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0029",
+      "name": "Binaurális 200/210 Hz (Δ10)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0030",
+      "name": "Binaurális 200/212 Hz (Δ12)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0031",
+      "name": "Binaurális 200/220 Hz (Δ20)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0032",
+      "name": "Binaurális 200/230 Hz (Δ30)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0033",
+      "name": "Binaurális 200/240 Hz (Δ40)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0034",
+      "name": "Binaurális 300/301 Hz (Δ1)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0035",
+      "name": "Binaurális 300/302 Hz (Δ2)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0036",
+      "name": "Binaurális 300/303 Hz (Δ3)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0037",
+      "name": "Binaurális 300/304 Hz (Δ4)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0038",
+      "name": "Binaurális 300/305 Hz (Δ5)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0039",
+      "name": "Binaurális 300/306 Hz (Δ6)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0040",
+      "name": "Binaurális 300/307 Hz (Δ7)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0041",
+      "name": "Binaurális 300/308 Hz (Δ8)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0042",
+      "name": "Binaurális 300/310 Hz (Δ10)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0043",
+      "name": "Binaurális 300/312 Hz (Δ12)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0044",
+      "name": "Binaurális 300/320 Hz (Δ20)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0045",
+      "name": "Binaurális 300/330 Hz (Δ30)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0046",
+      "name": "Binaurális 300/340 Hz (Δ40)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0047",
+      "name": "Binaurális 400/401 Hz (Δ1)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0048",
+      "name": "Binaurális 400/402 Hz (Δ2)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0049",
+      "name": "Binaurális 400/403 Hz (Δ3)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0050",
+      "name": "Binaurális 400/404 Hz (Δ4)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0051",
+      "name": "Binaurális 400/405 Hz (Δ5)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0052",
+      "name": "Binaurális 400/406 Hz (Δ6)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0053",
+      "name": "Binaurális 400/407 Hz (Δ7)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0054",
+      "name": "Binaurális 400/408 Hz (Δ8)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0055",
+      "name": "Binaurális 400/410 Hz (Δ10)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0056",
+      "name": "Binaurális 400/412 Hz (Δ12)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0057",
+      "name": "Binaurális 400/420 Hz (Δ20)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0058",
+      "name": "Binaurális 400/430 Hz (Δ30)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0059",
+      "name": "Binaurális 400/440 Hz (Δ40)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0060",
+      "name": "Binaurális 500/501 Hz (Δ1)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0061",
+      "name": "Binaurális 500/502 Hz (Δ2)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0062",
+      "name": "Binaurális 500/503 Hz (Δ3)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0063",
+      "name": "Binaurális 500/504 Hz (Δ4)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0064",
+      "name": "Binaurális 500/505 Hz (Δ5)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0065",
+      "name": "Binaurális 500/506 Hz (Δ6)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0066",
+      "name": "Binaurális 500/507 Hz (Δ7)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0067",
+      "name": "Binaurális 500/508 Hz (Δ8)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0068",
+      "name": "Binaurális 500/510 Hz (Δ10)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0069",
+      "name": "Binaurális 500/512 Hz (Δ12)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0070",
+      "name": "Binaurális 500/520 Hz (Δ20)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0071",
+      "name": "Binaurális 500/530 Hz (Δ30)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0072",
+      "name": "Binaurális 500/540 Hz (Δ40)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0073",
+      "name": "Binaurális 600/601 Hz (Δ1)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0074",
+      "name": "Binaurális 600/602 Hz (Δ2)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0075",
+      "name": "Binaurális 600/603 Hz (Δ3)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0076",
+      "name": "Binaurális 600/604 Hz (Δ4)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0077",
+      "name": "Binaurális 600/605 Hz (Δ5)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0078",
+      "name": "Binaurális 600/606 Hz (Δ6)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0079",
+      "name": "Binaurális 600/607 Hz (Δ7)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0080",
+      "name": "Binaurális 600/608 Hz (Δ8)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0081",
+      "name": "Binaurális 600/610 Hz (Δ10)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0082",
+      "name": "Binaurális 600/612 Hz (Δ12)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0083",
+      "name": "Binaurális 600/620 Hz (Δ20)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0084",
+      "name": "Binaurális 600/630 Hz (Δ30)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0085",
+      "name": "Binaurális 600/640 Hz (Δ40)",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0086",
+      "name": "AM 0.5 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0087",
+      "name": "AM 0.5 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0088",
+      "name": "AM 1 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0089",
+      "name": "AM 1 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0090",
+      "name": "AM 2 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0091",
+      "name": "AM 2 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0092",
+      "name": "AM 4 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0093",
+      "name": "AM 4 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0094",
+      "name": "AM 6 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0095",
+      "name": "AM 6 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0096",
+      "name": "AM 7.83 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0097",
+      "name": "AM 7.83 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0098",
+      "name": "AM 8 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0099",
+      "name": "AM 8 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0100",
+      "name": "AM 10 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0101",
+      "name": "AM 10 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0102",
+      "name": "AM 12 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0103",
+      "name": "AM 12 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0104",
+      "name": "AM 15 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0105",
+      "name": "AM 15 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0106",
+      "name": "AM 20 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0107",
+      "name": "AM 20 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0108",
+      "name": "AM 25 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0109",
+      "name": "AM 25 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0110",
+      "name": "AM 30 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0111",
+      "name": "AM 30 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0112",
+      "name": "AM 33 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0113",
+      "name": "AM 33 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0114",
+      "name": "AM 40 Hz / 220 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0115",
+      "name": "AM 40 Hz / 440 Hz vivő",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0116",
+      "name": "Izokronikus 1 Hz / 220 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0117",
+      "name": "Izokronikus 1 Hz / 440 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0118",
+      "name": "Izokronikus 2 Hz / 220 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0119",
+      "name": "Izokronikus 2 Hz / 440 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0120",
+      "name": "Izokronikus 3 Hz / 220 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0121",
+      "name": "Izokronikus 3 Hz / 440 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0122",
+      "name": "Izokronikus 4 Hz / 220 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0123",
+      "name": "Izokronikus 4 Hz / 440 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0124",
+      "name": "Izokronikus 5 Hz / 220 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0125",
+      "name": "Izokronikus 5 Hz / 440 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0126",
+      "name": "Izokronikus 6 Hz / 220 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0127",
+      "name": "Izokronikus 6 Hz / 440 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0128",
+      "name": "Izokronikus 7 Hz / 220 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0129",
+      "name": "Izokronikus 7 Hz / 440 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0130",
+      "name": "Izokronikus 8 Hz / 220 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0131",
+      "name": "Izokronikus 8 Hz / 440 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0132",
+      "name": "Izokronikus 10 Hz / 220 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0133",
+      "name": "Izokronikus 10 Hz / 440 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0134",
+      "name": "Izokronikus 12 Hz / 220 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0135",
+      "name": "Izokronikus 12 Hz / 440 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0136",
+      "name": "Izokronikus 20 Hz / 220 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0137",
+      "name": "Izokronikus 20 Hz / 440 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0138",
+      "name": "Izokronikus 30 Hz / 220 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0139",
+      "name": "Izokronikus 30 Hz / 440 Hz",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0140",
+      "name": "C4 A=432 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0141",
+      "name": "C#4 A=432 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0142",
+      "name": "D4 A=432 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0143",
+      "name": "D#4 A=432 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0144",
+      "name": "E4 A=432 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0145",
+      "name": "F4 A=432 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0146",
+      "name": "F#4 A=432 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0147",
+      "name": "G4 A=432 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0148",
+      "name": "G#4 A=432 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0149",
+      "name": "A4 A=432 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0150",
+      "name": "A#4 A=432 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0151",
+      "name": "B4 A=432 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0152",
+      "name": "C4 A=440 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0153",
+      "name": "C#4 A=440 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0154",
+      "name": "D4 A=440 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0155",
+      "name": "D#4 A=440 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0156",
+      "name": "E4 A=440 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0157",
+      "name": "F4 A=440 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0158",
+      "name": "F#4 A=440 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0159",
+      "name": "G4 A=440 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0160",
+      "name": "G#4 A=440 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0161",
+      "name": "A4 A=440 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0162",
+      "name": "A#4 A=440 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0163",
+      "name": "B4 A=440 Hz",
+      "mode": "sine",
+      "compiled_mode": 0,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0164",
+      "name": "Tiszta dúr 128 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0165",
+      "name": "Tiszta moll 128 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0166",
+      "name": "Tiszta dúr 136.1 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0167",
+      "name": "Tiszta moll 136.1 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0168",
+      "name": "Tiszta dúr 174 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0169",
+      "name": "Tiszta moll 174 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0170",
+      "name": "Tiszta dúr 220 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0171",
+      "name": "Tiszta moll 220 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0172",
+      "name": "Tiszta dúr 256 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0173",
+      "name": "Tiszta moll 256 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0174",
+      "name": "Tiszta dúr 432 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0175",
+      "name": "Tiszta moll 432 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0176",
+      "name": "Tiszta dúr 440 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0177",
+      "name": "Tiszta moll 440 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0178",
+      "name": "Tiszta dúr 528 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0179",
+      "name": "Tiszta moll 528 Hz",
+      "mode": "multi_sine",
+      "compiled_mode": 1,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0180",
+      "name": "Fehér zaj",
+      "mode": "white_noise",
+      "compiled_mode": 5,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0181",
+      "name": "Rózsaszín zaj",
+      "mode": "pink_noise",
+      "compiled_mode": 6,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0182",
+      "name": "Barna zaj",
+      "mode": "brown_noise",
+      "compiled_mode": 7,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0183",
+      "name": "Kék zaj",
+      "mode": "blue_noise",
+      "compiled_mode": 8,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0184",
+      "name": "Lila zaj",
+      "mode": "violet_noise",
+      "compiled_mode": 9,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0185",
+      "name": "60–120 Hz / 60s",
+      "mode": "sweep",
+      "compiled_mode": 10,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0186",
+      "name": "80–400 Hz / 60s",
+      "mode": "sweep",
+      "compiled_mode": 10,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0187",
+      "name": "100–1000 Hz / 60s",
+      "mode": "sweep",
+      "compiled_mode": 10,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0188",
+      "name": "200–2000 Hz / 60s",
+      "mode": "sweep",
+      "compiled_mode": 10,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0189",
+      "name": "400–8000 Hz / 60s",
+      "mode": "sweep",
+      "compiled_mode": 10,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429X-0190",
+      "name": "500–10000 Hz / 60s",
+      "mode": "sweep",
+      "compiled_mode": 10,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": true,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-001",
+      "name": "Schumann SR1 – 7,83 Hz · AM",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-002",
+      "name": "Schumann SR1 – 7,83 Hz · Binaurális",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-003",
+      "name": "Schumann SR1 – 7,83 Hz · Izokronikus",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-004",
+      "name": "Schumann SR2 – 14,3 Hz · AM",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-005",
+      "name": "Schumann SR2 – 14,3 Hz · Binaurális",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-006",
+      "name": "Schumann SR2 – 14,3 Hz · Izokronikus",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-007",
+      "name": "Schumann SR3 – 20,8 Hz · AM",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-008",
+      "name": "Schumann SR3 – 20,8 Hz · Binaurális",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-009",
+      "name": "Schumann SR3 – 20,8 Hz · Izokronikus",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-010",
+      "name": "Schumann SR4 – 27,3 Hz · AM",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-011",
+      "name": "Schumann SR4 – 27,3 Hz · Binaurális",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-012",
+      "name": "Schumann SR4 – 27,3 Hz · Izokronikus",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-013",
+      "name": "Schumann SR5 – 33,8 Hz · AM",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-014",
+      "name": "Schumann SR5 – 33,8 Hz · Binaurális",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-015",
+      "name": "Schumann SR5 – 33,8 Hz · Izokronikus",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-016",
+      "name": "Schumann SR6 – 39,0 Hz · AM",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-017",
+      "name": "Schumann SR6 – 39,0 Hz · Binaurális",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-018",
+      "name": "Schumann SR6 – 39,0 Hz · Izokronikus",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-019",
+      "name": "Schumann SR7 – 45,0 Hz · AM",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-020",
+      "name": "Schumann SR7 – 45,0 Hz · Binaurális",
+      "mode": "binaural",
+      "compiled_mode": 3,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429SR-021",
+      "name": "Schumann SR7 – 45,0 Hz · Izokronikus",
+      "mode": "isochronic",
+      "compiled_mode": 4,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429FR-001",
+      "name": "Ion-Alfvén / 0,5 Hz AM",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429FR-002",
+      "name": "Ion-Alfvén / 2 Hz AM",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429FR-003",
+      "name": "Geomágneses Pc1 / 1 Hz",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429FR-004",
+      "name": "Geomágneses Pc2 / 0,15 Hz",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429FR-005",
+      "name": "Geomágneses Pc3 / 0,05 Hz",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429FR-006",
+      "name": "Geomágneses Pc4 / 0,01 Hz",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429FR-007",
+      "name": "Óceáni mikroszeizmus / primer 0,07 Hz",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429FR-008",
+      "name": "Óceáni mikroszeizmus / szekunder 0,17 Hz",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429FR-009",
+      "name": "Lassú légzés / 0,10 Hz = 6/min",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429FR-010",
+      "name": "Hangstimuláció / 20 Hz AM",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429FR-011",
+      "name": "Hangstimuláció / 40 Hz AM",
+      "mode": "am",
+      "compiled_mode": 2,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    },
+    {
+      "id": "R429FR-012",
+      "name": "Magnetoszférikus chorus – szintetikus söprés",
+      "mode": "sweep",
+      "compiled_mode": 10,
+      "status": "AUDIO_CANDIDATE_NEEDS_ROUTE_VALIDATION",
+      "reason": "",
+      "source_missing": false,
+      "health_effect_verified": false
+    }
+  ]
+}
