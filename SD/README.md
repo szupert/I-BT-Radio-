@@ -29,4 +29,4 @@ A Relaxáció → Oktatóvideó gomb az eredeti I-BT-Radio RELAX.MP4 tartalmána
 
 ## Yellowboard 023 – 12 fps-es oktatóvideó és teljes fotóháttér
 
-A RELAX12.TXT jegyzékből a Yellowboard 023 a RELAX12.YRV képsort és a RELAXF.R56 teljes méretű fotóháttért tölti le. Az Oktatóvideó gomb 12 képkocka/másodperccel rajzolja a képet, az eddigi 44,1 kHz-es RELAXA.MP3 hangfájlhoz igazítva. A hét menügomb háttere áttetsző. A régebbi firmware SD-jegyzékei változatlanul elérhetők.
+A RELAX12.TXT jegyzékből a Yellowboard 023 a natív 480×280 képpontos RELAXHD.YRV képsort, a RELAXA.MP3 44,1 kHz-es hangfájlt és a RELAXF.R56 teljes méretű fotóháttért tölti le. Az Oktatóvideó gomb 12 képkocka/másodperccel rajzolja a képet a hangsávhoz igazítva. A hét menügomb háttere áttetsző. A régebbi firmware SD-jegyzékei változatlanul elérhetők.
