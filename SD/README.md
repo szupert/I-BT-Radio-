@@ -26,3 +26,7 @@ A fájlnevek, a kiejtésminták forrásai és licence a [hangminták leírásáb
 ## Yellowboard 020 – készülékes oktatóvideó
 
 A Relaxáció → Oktatóvideó gomb az eredeti I-BT-Radio RELAX.MP4 tartalmának Yellowboardhoz igazított változatát indítja. A készülék a RELAX.YRV képsort 6 képkocka/másodperccel rajzolja, a RELAXA.MP3 44,1 kHz-es monó hangját a beépített DAC-ra küldi. A videó és a Relaxáció fotós háttere az SD/VIDEO.TXT jegyzékből szinkronizálódik. A RELAX.MP4 továbbra is használható telefonon és számítógépen.
+
+## Yellowboard 023 – 12 fps-es oktatóvideó és teljes fotóháttér
+
+A RELAX12.TXT jegyzékből a Yellowboard 023 a RELAX12.YRV képsort és a RELAXF.R56 teljes méretű fotóháttért tölti le. Az Oktatóvideó gomb 12 képkocka/másodperccel rajzolja a képet, az eddigi 44,1 kHz-es RELAXA.MP3 hangfájlhoz igazítva. A hét menügomb háttere áttetsző. A régebbi firmware SD-jegyzékei változatlanul elérhetők.
