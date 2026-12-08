@@ -1,0 +1,56 @@
+{
+  "format": "IBT-COVERS-1",
+  "covers": [
+    {
+      "file": "PURRPLE_CAT_BLOOM.jpg",
+      "artist": "Purrple Cat",
+      "album": "Bloom",
+      "creator": "Purrplecat",
+      "source": "https://commons.wikimedia.org/wiki/File:Purrple_Cat_-_Bloom_%28album_cover%29.jpg",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized and encoded as JPEG",
+      "pixels": [
+        600,
+        600
+      ],
+      "bytes": 100746,
+      "sha256": "2ff0bedb96f6b3df2f3828ad906ba8f9d4a38f8a51b46d8ca40ebbf013a1b82f",
+      "source_bytes": 1211546,
+      "original_sha256": "dbd97e3403bca56f85b4ca3f76ebf6d7d658b45d63491448a0087e50d4ac8828"
+    },
+    {
+      "file": "JAIMIN_CUTTING_LOOSE.jpg",
+      "artist": "Jaimin",
+      "album": "Cutting Loose",
+      "creator": "Bubka 95; design by Visal A Chattopadhyay",
+      "source": "https://commons.wikimedia.org/wiki/File:Cutting_Loose_-_Album_Cover.png",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized and encoded as JPEG",
+      "pixels": [
+        600,
+        600
+      ],
+      "bytes": 46143,
+      "sha256": "3e0261c61d86bdc523b5a0a72728fc650866251e3179629fc8d18683f3402c0f",
+      "source_bytes": 6099776,
+      "original_sha256": "2028423d8c23f862631f1382cb30c89e88c580f67fb238bcec3a890192a3634b"
+    },
+    {
+      "file": "VARIOUS_THE_FLOOD.jpg",
+      "artist": "Various artists",
+      "album": "The Flood: Music for MANNA",
+      "creator": "Guyshomenet",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Flood_-_album_cover_-_3000px.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized and encoded as JPEG",
+      "pixels": [
+        600,
+        600
+      ],
+      "bytes": 129036,
+      "sha256": "a5aceb1619b597097d204c665514aaa3837a2c34802b238b14e6b9c36902b04d",
+      "source_bytes": 2283082,
+      "original_sha256": "e4966cb47dc47558898ea62ec689e89ae7cc0463398f623e8e2ec8a8342c270a"
+    }
+  ]
+}
