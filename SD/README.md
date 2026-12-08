@@ -22,3 +22,7 @@ A fájlnevek, a kiejtésminták forrásai és licence a [hangminták leírásáb
 
 - [Magyar útmutató](System/sound/UTMUTATO.TXT) a használatról, a hangokról és a teljes oktatói bemutató forrásáról.
 - [Magyar bevezető videó](System/sound/RELAX.MP4), 83 másodperc, CC BY-SA 3.0. Az SD-fájl telefonon vagy számítógépen lejátszható.
+
+## Yellowboard 020 – készülékes oktatóvideó
+
+A Relaxáció → Oktatóvideó gomb az eredeti I-BT-Radio RELAX.MP4 tartalmának Yellowboardhoz igazított változatát indítja. A készülék a RELAX.YRV képsort 6 képkocka/másodperccel rajzolja, a RELAXA.MP3 44,1 kHz-es monó hangját a beépített DAC-ra küldi. A videó és a Relaxáció fotós háttere az SD/VIDEO.TXT jegyzékből szinkronizálódik. A RELAX.MP4 továbbra is használható telefonon és számítógépen.
