@@ -1,4 +1,6 @@
-# I-BT-Radio · LIGHT R479
+# I-BT-Radio
+
+**[Yellowboard 4″ · 014 firmware letöltése](https://github.com/szupert/I-BT-Radio-/releases/download/V166-YB4-014/I-BT-Radio_Yellowboard_4_V166-YB4-014.zip)** · [Kiadási jegyzet és forrás](https://github.com/szupert/I-BT-Radio-/releases/tag/V166-YB4-014) · [SD-kártyacsomag](https://github.com/szupert/I-BT-Radio-/releases/download/V166-YB4-014/I-BT-Radio_SD.zip) · [SD és ARTWORK mappa](SD/)
 
 Internetrádió, SD-lejátszó, ébresztőóra és relaxációs programok a klasszikus ESP32-WROOM-os, 320 × 240-es érintőkijelzős rádióhoz. A LIGHT kiadás 4 MB flashsel, PSRAM nélkül fut.
 
@@ -13,8 +15,19 @@ A nyilvános ZIP meglévő, azonos partíciókiosztású R478 LIGHT rádió fris
 | Változat | Hardver és kiadás |
 |---|---|
 | LIGHT | Klasszikus ESP32-WROOM, 320 × 240, 4 MB flash. Az R479 PSRAM nélkül működik. A fenti ZIP meglévő R478 LIGHT frissítéséhez készült. |
+| Yellowboard 4″ | ESP32-32E, 480 × 320, 16 MiB flash, PSRAM nélkül. [014-es kiadás](https://github.com/szupert/I-BT-Radio-/releases/tag/V166-YB4-014) |
 | PRO | A projekt 16 MB flashsel és PSRAM-mal szerelt Yellow Board változata. A panelhez tartozó kiadást és bekötést válaszd. [Korábbi kiadások és bekötések](KORABBI_KIADASOK_ES_SKINEK.md) |
 | BIG P4 | A JC1060 fejlesztői csomag 1024 × 600-as érintőkijelzőt, C6 Wi-Fi-t és beépített ES8311 monó hangot használ. Saját telepítője és tesztállapota van. [Kompatibilis panel és letöltés](beta/BIG_P4_JC1060_DEV1/README.md) |
+
+## Yellowboard 4″ · 014
+
+A 16 MiB flashsel szerelt ESP32-32E Yellowboard 480 × 320 képpontos ST7796S kijelzőt, XPT2046 érintőt és beépített monó DAC-ot használ. PSRAM nélkül fut.
+
+- **JULIUS lejátszó.** Két PCM-jelszintmérő, előpufferelési jelzés és basszusvezérelt csőfény. A nyitókép és a fotós főmenü a belső flashben van.
+- **Online adókeresés.** A csőre koppintva nyílik. Ország, stílus, név, minimális bitráta és hangformátum állítható. A találat a készüléken menthető.
+- **Wi-Fi.** QWERTZ jelszóbevitel, automatikus profilmentés, valamint hálózatonkénti IP- és DNS-beállítások.
+- **Időjárás és ébresztő.** Ötnapos Open-Meteo előrejelzés és helyi ébresztőhang. Az előrejelzés a 014-es SD nélküli próbáján 8,8 másodperc alatt érkezett meg.
+- **SD-kiegészítők.** Órahátterek, skinek, katalógusfájlok és a kiadási csomag teljes `ARTWORK` mappája. A 014-eshez az SD-kártyacsomag kézzel másolható a kártya gyökerébe.
 
 ## A LIGHT funkciói
 
