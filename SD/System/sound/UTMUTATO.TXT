@@ -1,0 +1,55 @@
+I-BT-RADIO · ÖT ZENEI HANG ÉS HAT KILÉGZÉSI HANG
+
+Elindítás a Yellowboardon
+
+1. Helyezz be microSD-kártyát, kapcsolódj a Wi-Fi-re, és hagyd állni a lejátszót a letöltés alatt.
+2. Nyisd meg a Relaxáció → SD hangminták oldalt.
+3. Koppints egy zenei hangra vagy egy kiejtésmintára. Új hanghoz koppints a következő sorra.
+4. A Leállítás megszakítja a hangot. A Vissza a Relaxáció kezdőoldalára visz.
+5. Ha a fájlok egyszer már megérkeztek, a hangok internet nélkül is lejátszhatók.
+
+Kényelmes, ülő változat · rövid bevezetés
+
+Ülj le megtámasztott talppal, lazítsd el a vállad, és állítsd a rádiót halkra.
+Kezdj néhány természetes légzéssel. A belégzés legyen kényelmes, a kilégzést ne nyújtsd erővel.
+Zenei gyakorlathoz hallgass meg egy hangot, majd figyeld meg a csendet utána. Válthatsz hangot, vagy ismételheted ugyanazt.
+A kilégzési gyakorlathoz először hallgasd meg a rövid mandarin szótagot. A következő természetes kilégzésnél próbáld meg halkan, nyugodt tempóban utánozni a szájformát és a hangot.
+Két minta között térj vissza egy-két hétköznapi légzésre. Válassz ki egy hangot, vagy menj végig a hat hangon. Fiziológiai műveletet nem kell pontos másodpercre időzíteni.
+Ha megszédülsz vagy kényelmetlen a gyakorlat, állj meg, és lélegezz a megszokott módon.
+
+Öt zenei hang (Wǔ Yīn, a csomag C alapú példái)
+
+Gōng 宮 — dó, C4, 261,63 Hz — Föld/Lép — GONG.MP3
+Shāng 商 — ré, D4, 293,66 Hz — Fém/Tüdő — SHANG.MP3
+Jué 角 — mi, E4, 329,63 Hz — Fa/Máj — JUE.MP3
+Zhǐ 徵 — szó, G4, 392,00 Hz — Tűz/Szív — ZHI.MP3
+Yǔ 羽 — lá, A4, 440,00 Hz — Víz/Vese — YU.MP3
+
+Hat kilégzési hang (Liù Zì Jué, kiejtésminták)
+
+xū 嘘 — Fa/Máj — XU.MP3
+hē 呵 — Tűz/Szív — HE.MP3
+hū 呼 — Föld/Lép — HU.MP3
+sī 呬 — Fém/Tüdő — SI.MP3
+chuī 吹 — Víz/Vese — CHUI.MP3
+xī 嘻 — Hármas Melegítő (San Jiao) — XI.MP3
+
+Az elemek és szervnevek a hagyományos kínai orvoslás megfeleltetései. Ezek a hangminták relaxációra és gyakorlásra szolgálnak. A felsorolt hangok szervspecifikus gyógyhatása nem igazolt. Az ülő változat egy rövid hangfigyelő gyakorlat. A teljes mozgássorhoz kövesd az oktatói bemutatót.
+
+Videó és további források
+
+RELAX.MP4 — az I-BT-Radio saját, magyar nyelvű bevezető videója hangmintákkal. A microSD-ről telefonon vagy számítógépen nyitható meg. A Yellowboard 019 a külön MP3 hangokat játssza le.
+Teljes oktatói bemutató — British Health Qigong Association, Liu Zi Jue. Az oldalon beágyazott videó elérhető.
+https://healthqigong.org.uk/info/?page_alias=19th_health_Qigong_Course_forms_intro
+A kínai sportszövetség leírása a hat hangról és mozgásról.
+https://www.sport.gov.cn/qgzx/n5407/c837434/content.html
+Közérthető összefoglaló a qigong kutatási eredményeiről.
+https://www.nccih.nih.gov/health/qigong-what-you-need-to-know
+
+Forrás és licenc
+
+A kiejtésmintákat Chen Wang mondta fel. Audio-cmn, Hugo Lopez és Nicolas Vion, CC BY-SA 3.0.
+A minták pontos forrása és az átalakítások a TRACKS.txt fájlban szerepelnek.
+A RELAX.MP4 a kiejtésmintákat és az öt saját zenei hangot használja, a magyar feliratok és grafika az I-BT-Radio számára készültek. A videó licencelése CC BY-SA 3.0.
+https://creativecommons.org/licenses/by-sa/3.0/
+

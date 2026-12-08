@@ -17,3 +17,8 @@ A hangminták az SD System/sound mappájába kerülnek. A hozzájuk tartozó sze
 A Yellowboard 019 Relaxáció menüjében az öt zenei és a hat kilégzési hang külön választható.
 A rádió tétlen állapotban a [SOUND.TXT](SOUND.TXT) szerint tölti le őket, és a microSD-ről játssza le.
 A fájlnevek, a kiejtésminták forrásai és licence a [hangminták leírásában](System/sound/TRACKS.txt) szerepelnek.
+
+## Magyar relaxációs útmutató
+
+- [Magyar útmutató](System/sound/UTMUTATO.TXT) a használatról, a hangokról és a teljes oktatói bemutató forrásáról.
+- [Magyar bevezető videó](System/sound/RELAX.MP4), 83 másodperc, CC BY-SA 3.0. Az SD-fájl telefonon vagy számítógépen lejátszható.
