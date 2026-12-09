@@ -42,3 +42,7 @@ A RELAX30.TXT jegyzék a natív 480×280 képpontos, 30 fps-es oktatóvideót, a
 ## Yellowboard 030
 
 A RELAX3S.TXT jegyzék a natív 480×280 képpontos, 30 fps-es oktatóvideót, a 44,1 kHz-es MP3 hangot és a teljes fotóhátteret tartalmazza.
+
+## Yellowboard 031
+
+A RELAX3M.TXT jegyzék a natív 480×280 képpontos, 30 fps-es oktatóvideót, a 44,1 kHz-es MP3 hangot és a teljes fotóhátteret tartalmazza.
