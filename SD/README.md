@@ -34,3 +34,7 @@ A RELAX12.TXT jegyzékből a Yellowboard 023 a natív 480×280 képpontos RELAXH
 ## Yellowboard 024
 
 A RELAX24.TXT jegyzék a natív 480×280 képpontos, 24 fps-es oktatóvideót, a 44,1 kHz-es MP3 hangot és a teljes fotóhátteret tartalmazza.
+
+## Yellowboard 025
+
+A RELAX30.TXT jegyzék a natív 480×280 képpontos, 30 fps-es oktatóvideót, a 44,1 kHz-es MP3 hangot és a teljes fotóhátteret tartalmazza.
