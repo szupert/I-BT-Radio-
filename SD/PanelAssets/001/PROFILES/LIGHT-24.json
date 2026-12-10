@@ -1,0 +1,68 @@
+{
+  "schema": "IBT-PANEL-ASSETS-1",
+  "generation": 1,
+  "profile": "LIGHT-24",
+  "display": {
+    "width": 320,
+    "height": 240
+  },
+  "compatibility": "terv, paneltípus ellenőrzendő",
+  "covers": [
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_BLOOM-160X160.jpg",
+      "bytes": 10885,
+      "sha256": "dfd461e3ff5a95249e268e25bf47b245ff457ef11bb6648291ac27b8d5357858",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/JAIMIN_CUTTING_LOOSE-160X160.jpg",
+      "bytes": 5458,
+      "sha256": "75e0f612946eac3115549b79b838af657b38cdbc66a953099f52e7cc249f44be",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/VARIOUS_THE_FLOOD-160X160.jpg",
+      "bytes": 12660,
+      "sha256": "b7ce389c2fecdc3352aa7510a5f52b50013c028c18cbbc7dc1599ad24a750c63",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_SNOWBOUND-160X160.jpg",
+      "bytes": 8851,
+      "sha256": "fe0f7b041c76482131beeb9fb6c27e927ef4fd1bb78e2552e69bf60083633f28",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_UP_ALL_NIGHT-160X160.jpg",
+      "bytes": 7280,
+      "sha256": "c6ddd5cec351926f0825506a83910a8a0a66c4e11bc6fa59f6e2ad8016151a58",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_NOSTALGIA-160X160.jpg",
+      "bytes": 9082,
+      "sha256": "0c72c457d469968b4560ae0db84fba6f06226c64ae2df893e6965d9be47c544a",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/MATT_HSU_FOREST_PARTY-160X160.jpg",
+      "bytes": 12592,
+      "sha256": "50a9a94115877e7f894e5b6678b7b2532a4071f3d82c36b17fe6a60b5df10742",
+      "width": 160,
+      "height": 160
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/SANDSTONE_ALBUM-160X160.jpg",
+      "bytes": 14379,
+      "sha256": "4b863944e0623ba702c147af29ec581e52884c9be70ab100b649b19edba3951e",
+      "width": 160,
+      "height": 160
+    }
+  ]
+}

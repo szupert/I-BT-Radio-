@@ -1,0 +1,68 @@
+{
+  "schema": "IBT-PANEL-ASSETS-1",
+  "generation": 1,
+  "profile": "PRO-35",
+  "display": {
+    "width": 480,
+    "height": 320
+  },
+  "compatibility": "terv, vezérlő és tájolás ellenőrzendő",
+  "covers": [
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_BLOOM-320X320.jpg",
+      "bytes": 35564,
+      "sha256": "20e20e3cc426e646ac568f91e5d1d29ee8c1a49a98dc25f6a277954f48fd67a6",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/JAIMIN_CUTTING_LOOSE-320X320.jpg",
+      "bytes": 14995,
+      "sha256": "7708a892b32b21afa56c1e3b74fa10a7108a3cd474cc3d9b4692b3b3851e30ed",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/VARIOUS_THE_FLOOD-320X320.jpg",
+      "bytes": 42189,
+      "sha256": "b14c27166ed9bf9655156e4f3bb1a9b187177a9155256d9ef3f48f3b682dd86e",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_SNOWBOUND-320X320.jpg",
+      "bytes": 25144,
+      "sha256": "7b0b959b2bbf109460288017da58a4de31d64716edb460599b205d5d87ccfa7e",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_UP_ALL_NIGHT-320X320.jpg",
+      "bytes": 21531,
+      "sha256": "abe56a6a668937e492bfbe7388173dac16a69c9a938eb14e024aeb577ed4eee1",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_NOSTALGIA-320X320.jpg",
+      "bytes": 28103,
+      "sha256": "83627983f45cde500bb23e88019647a31c17b070370066787c927926064fbfe9",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/MATT_HSU_FOREST_PARTY-320X320.jpg",
+      "bytes": 41928,
+      "sha256": "5c15b7d3b970c93416a693c0459f1435b4aa6357d73332d33142abe66ea7ad89",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/SANDSTONE_ALBUM-320X320.jpg",
+      "bytes": 54285,
+      "sha256": "2ef5037d900f2f45fab324faede05e2e43e46bf036d71665a3e685ed9a09b8b7",
+      "width": 320,
+      "height": 320
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "IBT-PANEL-ASSETS-1",
+  "generation": 1,
+  "profile": "BIG-P4-70",
+  "display": {
+    "width": 1024,
+    "height": 600
+  },
+  "compatibility": "profil, 1024×600 on-device pack olvasó nyitott",
+  "covers": [
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_BLOOM-1024X1024.jpg",
+      "bytes": 346403,
+      "sha256": "13f67b4fd3b97e6ba411e44a57391cc26e2a4a242e7bad9682099704a834066d",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/JAIMIN_CUTTING_LOOSE-1024X1024.jpg",
+      "bytes": 154071,
+      "sha256": "22951f343232aa209e8007fe52646ad0db6169816f3805644868582a3467bfed",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/VARIOUS_THE_FLOOD-1024X1024.jpg",
+      "bytes": 409715,
+      "sha256": "5878903b75f9a49d04f91d0252539b1893ea60908e66f31a60bee28fefa970ef",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_SNOWBOUND-640X640.jpg",
+      "bytes": 83569,
+      "sha256": "e23ebff985f3d9017f530a3cd20a6b5b8a76932100154a1edd368aed54ba3902",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_UP_ALL_NIGHT-1024X1024.jpg",
+      "bytes": 129905,
+      "sha256": "4e6d44746842f8fdf3d7a8510f0e31d09da3c1add995b4c03f7a86cf811047f9",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_NOSTALGIA-1024X1024.jpg",
+      "bytes": 258468,
+      "sha256": "7b521e60466d468c3f632f818cc8e4ae77542e074a5ca52feeae56e5c58b1226",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/MATT_HSU_FOREST_PARTY-1024X1024.jpg",
+      "bytes": 404637,
+      "sha256": "062f65af4fe974c38b9ac0e267c2e893b6088761b39c5f15467b39dfc3294f73",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/SANDSTONE_ALBUM-1024X1024.jpg",
+      "bytes": 651772,
+      "sha256": "e42777081ee0afa17326b28b1b5a411f0cb64b53b20839afd646517c63a7a74f",
+      "width": 1024,
+      "height": 1024
+    }
+  ]
+}

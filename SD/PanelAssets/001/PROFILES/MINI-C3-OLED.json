@@ -1,0 +1,69 @@
+{
+  "schema": "IBT-PANEL-ASSETS-1",
+  "generation": 1,
+  "profile": "MINI-C3-OLED",
+  "display": {
+    "width": 72,
+    "height": 40
+  },
+  "compatibility": "monokróm, borító a WebUI-profilban",
+  "covers": [
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_BLOOM-240X240.jpg",
+      "bytes": 21300,
+      "sha256": "e8c134f506d1a7746cc53cc13fb639aebfb070dd798e0190076acd6ebbb84716",
+      "width": 240,
+      "height": 240
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/JAIMIN_CUTTING_LOOSE-240X240.jpg",
+      "bytes": 9763,
+      "sha256": "e66e49e0b8687c5cd3ad231918637e39812b363331bc09d520937bf100a36e7b",
+      "width": 240,
+      "height": 240
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/VARIOUS_THE_FLOOD-240X240.jpg",
+      "bytes": 25632,
+      "sha256": "6673ad9840f1a95e213541a5fc3623c30d3ebfd0c8904d39a1370c18a999112e",
+      "width": 240,
+      "height": 240
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_SNOWBOUND-240X240.jpg",
+      "bytes": 16682,
+      "sha256": "bba00aa6424fdb00446226ce09979d0f465e2a8134fc1d881045c339cc6de38f",
+      "width": 240,
+      "height": 240
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_UP_ALL_NIGHT-240X240.jpg",
+      "bytes": 13979,
+      "sha256": "7d8ddc1d59aaba9f0c6b5202610838b30c740eea308bef4310ca866e6b3a96ab",
+      "width": 240,
+      "height": 240
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_NOSTALGIA-240X240.jpg",
+      "bytes": 17671,
+      "sha256": "8f4ab46ad0fdef4cbfd4c59956cdc97e6003c2e48b351392d11912896d9d4612",
+      "width": 240,
+      "height": 240
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/MATT_HSU_FOREST_PARTY-240X240.jpg",
+      "bytes": 25124,
+      "sha256": "81ea9981e45da82f46ebedcc3ed6a317e3a0a82770077f0ae18eeca1795fcfc2",
+      "width": 240,
+      "height": 240
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/SANDSTONE_ALBUM-240X240.jpg",
+      "bytes": 31244,
+      "sha256": "c1be1d6dcadca99f310f32bae8cedabd799e352d3af0853f3b74e7d6140db1b7",
+      "width": 240,
+      "height": 240
+    }
+  ],
+  "covers_surface": "web-only"
+}

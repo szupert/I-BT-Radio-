@@ -1,0 +1,77 @@
+{
+  "schema": "IBT-PANEL-ASSETS-1",
+  "generation": 1,
+  "profile": "YELLOWBOARD-40",
+  "display": {
+    "width": 480,
+    "height": 320
+  },
+  "compatibility": "034 YBS menüskin kompatibilis",
+  "covers": [
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_BLOOM-480X480.jpg",
+      "bytes": 93132,
+      "sha256": "1fd33eb8fb8ad168ef105404286c2f2b078021f8dab681fde668f255b8fafa38",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/JAIMIN_CUTTING_LOOSE-480X480.jpg",
+      "bytes": 40078,
+      "sha256": "97c8e40fe38567078bfa416bf7e29abdc393b9b6a0fa69d04735d39532c6b6d5",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/VARIOUS_THE_FLOOD-480X480.jpg",
+      "bytes": 109988,
+      "sha256": "f73a1771355346c17e81b79e278a17df8ec17544a80eadfdb56026b131ae2db2",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_SNOWBOUND-480X480.jpg",
+      "bytes": 57215,
+      "sha256": "852498d1db3a235bb16d2f5adddaa0b292087ddfae93b83cf47db395c1a2f798",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_UP_ALL_NIGHT-480X480.jpg",
+      "bytes": 48434,
+      "sha256": "a10703ae415d4b7dfb70fe5dc1c8cf2b0f66f4a72c8d94afce5026abb9954a80",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/PURRPLE_CAT_NOSTALGIA-480X480.jpg",
+      "bytes": 71341,
+      "sha256": "e39998a6bacab49194f40555c02c27d0dbaf466f209b92369e85036f423638ac",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/MATT_HSU_FOREST_PARTY-480X480.jpg",
+      "bytes": 109240,
+      "sha256": "b644a51fc0ed99387b7235ad2293f4f5ad790931d00cee36a7cf9adace804ff6",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "file": "ARTWORK/LIBRARY/HD001/SANDSTONE_ALBUM-480X480.jpg",
+      "bytes": 156396,
+      "sha256": "c90c8c1e4d1b24c102967dffae12919c34206c819fb3eac16bf0c222fc696d55",
+      "width": 480,
+      "height": 480
+    }
+  ],
+  "display_assets": [
+    {
+      "file": "System/ui/skins/JULIUS-ESTI-001.YBS",
+      "bytes": 308504,
+      "sha256": "1edf6260e2cac52a018dfd5ec1a308ccb097850befb7fdafc997e9bdcde973b3",
+      "width": 480,
+      "height": 320
+    }
+  ]
+}
