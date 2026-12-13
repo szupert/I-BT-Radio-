@@ -1,0 +1,55 @@
+ARTWORK/LIBRARY/HD001/PURRPLE_CAT_BLOOM-240X240.jpg
+ARTWORK/ALBUMS/02/A8D6D4202639ABA0A.ART
+Purrplecat
+https://commons.wikimedia.org/wiki/File:Purrple_Cat_-_Bloom_%28album_cover%29.jpg
+https://creativecommons.org/licenses/by/4.0/
+EXIF orientation, aspect-preserving downsampling, metadata removal and baseline JPEG encoding, native RGB332 crop for ART when present.
+
+ARTWORK/LIBRARY/HD001/JAIMIN_CUTTING_LOOSE-240X240.jpg
+ARTWORK/ALBUMS/4D/A2361D84DCA001D55.ART
+Bubka 95; design by Visal A Chattopadhyay
+https://commons.wikimedia.org/wiki/File:Cutting_Loose_-_Album_Cover.png
+https://creativecommons.org/licenses/by/4.0/
+EXIF orientation, aspect-preserving downsampling, metadata removal and baseline JPEG encoding, native RGB332 crop for ART when present.
+
+ARTWORK/LIBRARY/HD001/VARIOUS_THE_FLOOD-240X240.jpg
+-
+Guyshomenet
+https://commons.wikimedia.org/wiki/File:The_Flood_-_album_cover_-_3000px.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+EXIF orientation, aspect-preserving downsampling, metadata removal and baseline JPEG encoding, native RGB332 crop for ART when present.
+
+ARTWORK/LIBRARY/HD001/PURRPLE_CAT_SNOWBOUND-240X240.jpg
+ARTWORK/ALBUMS/D4/A267537D4A02B508C.ART
+Purrplecat
+https://commons.wikimedia.org/wiki/File:Purrple_Cat_-_Snowbound_%28album_cover%29.jpg
+https://creativecommons.org/licenses/by/4.0/
+EXIF orientation, aspect-preserving downsampling, metadata removal and baseline JPEG encoding, native RGB332 crop for ART when present.
+
+ARTWORK/LIBRARY/HD001/PURRPLE_CAT_UP_ALL_NIGHT-240X240.jpg
+ARTWORK/ALBUMS/7D/AC418E97D69921847.ART
+Purrplecat
+https://commons.wikimedia.org/wiki/File:Purrple_Cat_-_Up_All_Night_%28album_cover%29.jpg
+https://creativecommons.org/licenses/by/4.0/
+EXIF orientation, aspect-preserving downsampling, metadata removal and baseline JPEG encoding, native RGB332 crop for ART when present.
+
+ARTWORK/LIBRARY/HD001/PURRPLE_CAT_NOSTALGIA-240X240.jpg
+ARTWORK/ALBUMS/39/A41A6C5393774D22D.ART
+Purrplecat
+https://commons.wikimedia.org/wiki/File:Purrple_Cat_-_Nostalgia_and_Moving_On_%28album_cover%29.jpg
+https://creativecommons.org/licenses/by/4.0/
+EXIF orientation, aspect-preserving downsampling, metadata removal and baseline JPEG encoding, native RGB332 crop for ART when present.
+
+ARTWORK/LIBRARY/HD001/MATT_HSU_FOREST_PARTY-240X240.jpg
+ARTWORK/ALBUMS/3A/A86047E3AB666A890.ART
+Ripslyme; photo by Rod Pilbeam
+https://commons.wikimedia.org/wiki/File:Matt_Hsu%27s_Obscure_Orchestra_-_Forest_Party_-_album_cover.png
+https://creativecommons.org/licenses/by/4.0/
+EXIF orientation, aspect-preserving downsampling, metadata removal and baseline JPEG encoding, native RGB332 crop for ART when present.
+
+ARTWORK/LIBRARY/HD001/SANDSTONE_ALBUM-240X240.jpg
+-
+Chcacioppo; adapted from a photograph by Frank Schulenburg
+https://commons.wikimedia.org/wiki/File:Sandstone_album_cover.png
+https://creativecommons.org/licenses/by-sa/4.0
+EXIF orientation, aspect-preserving downsampling, metadata removal and baseline JPEG encoding, native RGB332 crop for ART when present.
