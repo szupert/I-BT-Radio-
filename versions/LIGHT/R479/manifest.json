@@ -24,5 +24,7 @@
   "tag": "V166-R479-LIGHT",
   "release_commit": "b529117e460dfd09189416a11191c733b7686617",
   "prerelease": false,
-  "kind": "app-only"
+  "kind": "app-only",
+  "app_elf_sha256": "5a21690e747b598aa160c0f30585fe9f780193e43075b91cba183ae80d31c518",
+  "source_evidence": "unmatched"
 }
