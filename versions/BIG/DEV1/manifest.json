@@ -1,0 +1,28 @@
+{
+  "id": "BIG-DEV1",
+  "board": "BIG",
+  "version": "DEV1",
+  "hardware": "ESP32-P4 · JC1060 · 16 MB flash",
+  "stage": "Archív béta",
+  "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/BIG_P4_JC1060_DEV1/README.md",
+  "assets": [
+    {
+      "name": "I-BT-Radio_BIG_BETA_Install.exe",
+      "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/BIG_P4_JC1060_DEV1/I-BT-Radio_BIG_BETA_Install.exe",
+      "size": 15213063,
+      "sha256": "0f0f34fff7612e772df1da50a36cc3e1c440f2c8c35f9c3c1bef426144d50d2f",
+      "role": "exe",
+      "git_blob": "386fa7c3f6f1c999fb3a3dad652bc0617f9c49ce"
+    },
+    {
+      "name": "firmware.bin",
+      "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/BIG_P4_JC1060_DEV1/firmware.bin",
+      "size": 2341152,
+      "sha256": "5293de18293ddf9edcf2e696b763e4867db069ec610d5980179297c6f7f7ab72",
+      "role": "bin",
+      "git_blob": "a88a0d7266ef2a8368f31b7207f3b79fed8f6e6f"
+    }
+  ],
+  "notes": "A BIG saját P4 hardverprofilja. A külön BIN-t és a telepítőt az eredeti panel útmutatója alapján használd.",
+  "kind": "archive"
+}

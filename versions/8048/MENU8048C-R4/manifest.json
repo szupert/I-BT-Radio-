@@ -1,0 +1,35 @@
+{
+  "id": "8048-MENU8048C-R4",
+  "board": "8048",
+  "version": "MENU8048C-R4",
+  "hardware": "ESP32-S3 · 16 MB flash · 8 MB PSRAM · 800 × 480 · kapacitív érintés",
+  "stage": "Archív béta",
+  "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/8048/MENU8048C-R4/README.md",
+  "assets": [
+    {
+      "name": "I-BT-Radio-8048-Install.exe",
+      "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/8048/MENU8048C-R4/I-BT-Radio-8048-Install.exe",
+      "size": 21909112,
+      "sha256": "15c354e3406173b1b95c3a00aceeab820afca49135c874f705ebc1ed054f7fcc",
+      "role": "exe",
+      "git_blob": "21dd10e8ae3032f51dba9f5997260c8b1e636ea7"
+    },
+    {
+      "name": "8048-MENU8048C-R4-source.zip",
+      "url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/8048-MENU8048C-R4-source.zip",
+      "size": 567934,
+      "sha256": "bc0e3b0f7d7c749117b48e82959a9967533f1355bb6bd1e4df28017b025b8e85",
+      "role": "source"
+    }
+  ],
+  "notes": "Navigációs demó a kapacitív panelhez. A menü és az érintés portolásának kiindulópontja.",
+  "kind": "archive",
+  "source_tree": "https://github.com/szupert/I-BT-Radio-/tree/31af7472bddeb9046d48062d2d9207572e57b391/source/8048",
+  "source_commit": "31af7472bddeb9046d48062d2d9207572e57b391",
+  "source_zip": "source/8048-MENU8048C-R4-source.zip",
+  "source_sha256": "bc0e3b0f7d7c749117b48e82959a9967533f1355bb6bd1e4df28017b025b8e85",
+  "files": 33,
+  "manifest_verified": 31,
+  "source_url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/8048-MENU8048C-R4-source.zip",
+  "platformio_env": "menu8048c"
+}

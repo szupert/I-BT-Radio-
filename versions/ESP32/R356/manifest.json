@@ -1,0 +1,20 @@
+{
+  "id": "ESP32-R356",
+  "board": "ESP32",
+  "version": "R356",
+  "hardware": "Windows x64 · az eredeti telepítő panelazonosítása szerint",
+  "stage": "Archív béta",
+  "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/V166_R356/README.md",
+  "assets": [
+    {
+      "name": "I-BT-Radio_BETA_Install.exe",
+      "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/V166_R356/I-BT-Radio_BETA_Install.exe",
+      "size": 14268026,
+      "sha256": "14c4df3a8755d5e012636f59d5f05c29c1455d44eb8200bce59b4cbd88ec73b2",
+      "role": "exe",
+      "git_blob": "6fec331249149d89dc2f72f6ff6955092d68a5b2"
+    }
+  ],
+  "notes": "A korábbi nyilvános változat az eredeti besorolásával. A telepítés feltételeit és ismert korlátait az adott panel leírása tartalmazza.",
+  "kind": "archive"
+}

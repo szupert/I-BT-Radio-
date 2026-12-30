@@ -1,0 +1,35 @@
+{
+  "id": "LIGHT-R211",
+  "board": "LIGHT",
+  "version": "R211",
+  "hardware": "4MB PSRAM NELKUL",
+  "stage": "Archív béta",
+  "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/AUTO_20261022/README.md",
+  "assets": [
+    {
+      "name": "I-BT-Radio-Auto4-Install.exe",
+      "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/AUTO_20261022/I-BT-Radio-Auto4-Install.exe",
+      "size": 27901892,
+      "sha256": "98fb4ff5d7e3725452575fb6847e1640d50174b2140957fb806a87a1c10dca9e",
+      "role": "exe",
+      "git_blob": "c293f4adb3d7aac0bb033329b777956bd5668b6a"
+    },
+    {
+      "name": "LIGHT-R211-source.zip",
+      "url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/LIGHT-R211-source.zip",
+      "size": 5954461,
+      "sha256": "ef8d5d5c016ad6442201bd98edbf7c226f8b8fec44d23b3e78a766c6a2205898",
+      "role": "source"
+    }
+  ],
+  "notes": "Az automatikus telepítő négy különböző hardverprofilt tartalmaz. Ez a bejegyzés a fenti memóriakiosztásra vonatkozik. A telepítő azonos fájl, a benne lévő profilok eltérnek. Diagnosztikai változat, korlátozott funkciókkal.",
+  "kind": "multi-profile",
+  "source_tree": "https://github.com/szupert/I-BT-Radio-/tree/aafecb84682174926a9fa5ff0ea5cb8d3dabe043/source/light",
+  "source_commit": "aafecb84682174926a9fa5ff0ea5cb8d3dabe043",
+  "source_zip": "source/LIGHT-R211-source.zip",
+  "source_sha256": "ef8d5d5c016ad6442201bd98edbf7c226f8b8fec44d23b3e78a766c6a2205898",
+  "files": 577,
+  "manifest_verified": 577,
+  "source_url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/LIGHT-R211-source.zip",
+  "platformio_env": "lite4"
+}

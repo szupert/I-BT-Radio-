@@ -1,0 +1,26 @@
+{
+  "id": "LIGHT-R174",
+  "board": "LIGHT",
+  "version": "R174",
+  "hardware": "ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240",
+  "stage": "Archív béta",
+  "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/R174/README.md",
+  "assets": [
+    {
+      "name": "I-BT-Radio_Light4MB_R174_BETA.zip",
+      "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/R174/I-BT-Radio_Light4MB_R174_BETA.zip",
+      "size": 1608438,
+      "sha256": "6f6fac158bffef1255c564a8f769ae4181a44cb69bdb6cceeef4fb150a136f0b",
+      "role": "firmware",
+      "git_blob": "a4c3b7160dffa4caf1296365b019eccceb8813d9",
+      "app": {
+        "member": "I-BT-Radio_Light4MB_R174_BETA/4MB_PSRAM_NELKUL/INSTALLER/firmware.bin",
+        "size": 2357088,
+        "sha256": "3d207ab0fe62d4c97ccc61391463c293d1680d2297075e7678d1d3c2ed00df00",
+        "esp_chip_id": 0
+      }
+    }
+  ],
+  "notes": "A korábbi nyilvános változat az eredeti besorolásával. A telepítés feltételeit és ismert korlátait az adott panel leírása tartalmazza.",
+  "kind": "archive"
+}

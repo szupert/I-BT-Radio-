@@ -1,0 +1,20 @@
+{
+  "id": "LIGHT16-R189",
+  "board": "LIGHT16",
+  "version": "R189",
+  "hardware": "16MB PSRAM NELKUL",
+  "stage": "Archív béta",
+  "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM_NELKUL/AUTO_20261022/README.md",
+  "assets": [
+    {
+      "name": "I-BT-Radio-Auto4-Install.exe",
+      "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM_NELKUL/AUTO_20261022/I-BT-Radio-Auto4-Install.exe",
+      "size": 27901892,
+      "sha256": "98fb4ff5d7e3725452575fb6847e1640d50174b2140957fb806a87a1c10dca9e",
+      "role": "exe",
+      "git_blob": "c293f4adb3d7aac0bb033329b777956bd5668b6a"
+    }
+  ],
+  "notes": "Az automatikus telepítő négy különböző hardverprofilt tartalmaz. Ez a bejegyzés a fenti memóriakiosztásra vonatkozik. A telepítő azonos fájl, a benne lévő profilok eltérnek.",
+  "kind": "multi-profile"
+}

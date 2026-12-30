@@ -1,0 +1,20 @@
+{
+  "id": "PRO-R151",
+  "board": "PRO",
+  "version": "R151",
+  "hardware": "Klasszikus ESP32 · 16 MB flash · PSRAM · 320 × 240",
+  "stage": "Archív béta",
+  "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/V166_R151/README.md",
+  "assets": [
+    {
+      "name": "I-BT-Radio-R151-Install.exe",
+      "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/V166_R151/I-BT-Radio-R151-Install.exe",
+      "size": 25229950,
+      "sha256": "2be20d4e7f2f31c74b0a2602b615dd22a9b9ebce213b9796a8f7a279b297faa2",
+      "role": "exe",
+      "git_blob": "737e57d29b20ea3a94b46b0c738d252821a2200e"
+    }
+  ],
+  "notes": "A korábbi nyilvános változat az eredeti besorolásával. A telepítés feltételeit és ismert korlátait az adott panel leírása tartalmazza.",
+  "kind": "archive"
+}

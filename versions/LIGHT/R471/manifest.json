@@ -1,0 +1,28 @@
+{
+  "id": "LIGHT-R471",
+  "board": "LIGHT",
+  "version": "R471",
+  "hardware": "ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240",
+  "stage": "Tesztkiadás",
+  "original": "https://github.com/szupert/I-BT-Radio-/releases/tag/V166-R471-LIGHT",
+  "assets": [
+    {
+      "name": "I-BT-Radio_LIGHT_R471_app.zip",
+      "size": 2058286,
+      "sha256": "38bcb4b247ee65fda23329951d46353afe4931d1ca655e57b008e355eec05bce",
+      "url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-R471-LIGHT/I-BT-Radio_LIGHT_R471_app.zip",
+      "role": "firmware",
+      "app": {
+        "member": "firmware.bin",
+        "size": 3126944,
+        "sha256": "c887b675485f12aafdf1bb0b597805f1bd3e2db535698add474dc82bae84ecb4",
+        "esp_chip_id": 0
+      }
+    }
+  ],
+  "notes": "Csak alkalmazás, az eredeti csomag R470-es LIGHT-kiosztást feltételez. Üres panelhez külön indítókód és partíciós tábla kell.",
+  "tag": "V166-R471-LIGHT",
+  "release_commit": "45559bba40474713fb198d83744e1fbbb2174dc9",
+  "prerelease": true,
+  "kind": "app-only"
+}

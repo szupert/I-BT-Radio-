@@ -1,0 +1,504 @@
+{
+  "schema": 1,
+  "repository": "szupert/I-BT-Radio-",
+  "archive_commit": "31af7472bddeb9046d48062d2d9207572e57b391",
+  "versions": [
+    {
+      "id": "LIGHT-R479",
+      "board": "LIGHT",
+      "version": "R479",
+      "hardware": "ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240",
+      "stage": "Kiadás",
+      "original": "https://github.com/szupert/I-BT-Radio-/releases/tag/V166-R479-LIGHT",
+      "assets": [
+        {
+          "name": "I-BT-Radio_LIGHT_R479_app.zip",
+          "size": 2069934,
+          "sha256": "30b0a56bae64a5afa3ba9b8ae1116f76cd5102783aad014ca999358a5fbe4e06",
+          "url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-R479-LIGHT/I-BT-Radio_LIGHT_R479_app.zip",
+          "role": "firmware",
+          "app": {
+            "member": "firmware.bin",
+            "size": 3123504,
+            "sha256": "8f840518eed1ce1844de09c1dde7f614bda924bba38d6e950b538834b75cd8c8",
+            "esp_chip_id": 0
+          }
+        }
+      ],
+      "notes": "Csak alkalmazás. Az eredeti csomag azonos partíciókiosztású R478 LIGHT panelt feltételez. Az alkalmazás önmagában kevés az üres panel indulásához.",
+      "tag": "V166-R479-LIGHT",
+      "release_commit": "b529117e460dfd09189416a11191c733b7686617",
+      "prerelease": false,
+      "kind": "app-only"
+    },
+    {
+      "id": "LIGHT-R471",
+      "board": "LIGHT",
+      "version": "R471",
+      "hardware": "ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240",
+      "stage": "Tesztkiadás",
+      "original": "https://github.com/szupert/I-BT-Radio-/releases/tag/V166-R471-LIGHT",
+      "assets": [
+        {
+          "name": "I-BT-Radio_LIGHT_R471_app.zip",
+          "size": 2058286,
+          "sha256": "38bcb4b247ee65fda23329951d46353afe4931d1ca655e57b008e355eec05bce",
+          "url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-R471-LIGHT/I-BT-Radio_LIGHT_R471_app.zip",
+          "role": "firmware",
+          "app": {
+            "member": "firmware.bin",
+            "size": 3126944,
+            "sha256": "c887b675485f12aafdf1bb0b597805f1bd3e2db535698add474dc82bae84ecb4",
+            "esp_chip_id": 0
+          }
+        }
+      ],
+      "notes": "Csak alkalmazás, az eredeti csomag R470-es LIGHT-kiosztást feltételez. Üres panelhez külön indítókód és partíciós tábla kell.",
+      "tag": "V166-R471-LIGHT",
+      "release_commit": "45559bba40474713fb198d83744e1fbbb2174dc9",
+      "prerelease": true,
+      "kind": "app-only"
+    },
+    {
+      "id": "LIGHT-R418",
+      "board": "LIGHT",
+      "version": "R418",
+      "hardware": "ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240",
+      "stage": "Tesztkiadás",
+      "original": "https://github.com/szupert/I-BT-Radio-/releases/tag/V166-R418-LIGHT",
+      "assets": [
+        {
+          "name": "I-BT-Radio_LIGHT_R418_TEST.zip",
+          "size": 2150003,
+          "sha256": "1b3e46b7693402a922ec05101655a9504d87bf9dab4919a4bbcc710e36cfe1b9",
+          "url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-R418-LIGHT/I-BT-Radio_LIGHT_R418_TEST.zip",
+          "role": "firmware",
+          "app": {
+            "member": "INSTALLER/VARIANTS/4MB_PSRAM_NELKUL/INSTALLER/firmware.bin",
+            "size": 3137472,
+            "sha256": "14502a928b9ca469b3c33b51317088ee234cf4f4bbf46ad3df24b3fa85618caa",
+            "esp_chip_id": 0
+          }
+        }
+      ],
+      "notes": "Az eredeti tesztcsomag tartalmazza a partíciókat és a feltöltőeszközöket. A készülékes ellenőrzés korlátai az eredeti leírásban szerepelnek.",
+      "tag": "V166-R418-LIGHT",
+      "release_commit": "155c391be75e909ca9dee1074539b28d416c30c7",
+      "prerelease": true,
+      "kind": "package"
+    },
+    {
+      "id": "LIGHT-R352",
+      "board": "LIGHT",
+      "version": "R352",
+      "hardware": "ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240",
+      "stage": "Archív béta",
+      "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/V166_R352/README.md",
+      "assets": [
+        {
+          "name": "I-BT-Radio_R352_BETA.zip",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/V166_R352/I-BT-Radio_R352_BETA.zip",
+          "size": 1928426,
+          "sha256": "853b167b606c1ad483c3ded8524e59db84a1ba1eb71a7d0e1ecd57900ee07a88",
+          "role": "firmware",
+          "git_blob": "d2c1c591af01048c2068d51547ec8e97a0a7404f",
+          "app": {
+            "member": "I-BT-Radio_TEST/INSTALLER/VARIANTS/4MB_PSRAM_NELKUL/INSTALLER/firmware.bin",
+            "size": 3098448,
+            "sha256": "fcc624caabba0c7c29745eafa34ab113e178e508028e63b56a9029e0456e3e9a",
+            "esp_chip_id": 0
+          }
+        }
+      ],
+      "notes": "A korábbi nyilvános változat az eredeti besorolásával. A telepítés feltételeit és ismert korlátait az adott panel leírása tartalmazza.",
+      "kind": "archive"
+    },
+    {
+      "id": "LIGHT-R270",
+      "board": "LIGHT",
+      "version": "R270",
+      "hardware": "ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240",
+      "stage": "Archív béta",
+      "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/R270/README.md",
+      "assets": [
+        {
+          "name": "I-BT-Radio-Auto4-Install.exe",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/R270/I-BT-Radio-Auto4-Install.exe",
+          "size": 28274332,
+          "sha256": "ab6d4b30e0f03694f568adc9e291d556d46eda8470d44cb5a4283ccf305fb7f4",
+          "role": "exe",
+          "git_blob": "616e9cd6a23d58c7b831e74fcb1f7efbb4fe62cc"
+        },
+        {
+          "name": "LIGHT-R270-source.zip",
+          "url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/LIGHT-R270-source.zip",
+          "size": 6296995,
+          "sha256": "696efc428bd881f6c22ceda22c88aeaa9cf8758dc6dafcadd6d9b6beb359178b",
+          "role": "source"
+        }
+      ],
+      "notes": "Ez az automatikus telepítő R270-et a 4 MB-os, PSRAM nélküli profilon választja. Más memória esetén eltérő verziót telepíthet.",
+      "kind": "multi-profile",
+      "source_tree": "https://github.com/szupert/I-BT-Radio-/tree/bf7573ca8235e4d2d4d3b78597cd4e6ab43356d4/source/light",
+      "source_commit": "bf7573ca8235e4d2d4d3b78597cd4e6ab43356d4",
+      "source_zip": "source/LIGHT-R270-source.zip",
+      "source_sha256": "696efc428bd881f6c22ceda22c88aeaa9cf8758dc6dafcadd6d9b6beb359178b",
+      "files": 644,
+      "manifest_verified": 644,
+      "source_url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/LIGHT-R270-source.zip",
+      "platformio_env": "lite4"
+    },
+    {
+      "id": "LIGHT-R216",
+      "board": "LIGHT",
+      "version": "R216",
+      "hardware": "ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240",
+      "stage": "Archív béta",
+      "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/R216/README.md",
+      "assets": [
+        {
+          "name": "I-BT-Radio-Auto4-Install.exe",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/R216/I-BT-Radio-Auto4-Install.exe",
+          "size": 28292101,
+          "sha256": "5a1486c2519bfba8a6d0c3a82e4adb57906cc32d78b22de533dc1ee2c1ad652a",
+          "role": "exe",
+          "git_blob": "077d72126422b469716f716c4f71cd669c409a24"
+        },
+        {
+          "name": "LIGHT-R216-source.zip",
+          "url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/LIGHT-R216-source.zip",
+          "size": 5960772,
+          "sha256": "719f0419c3ac3c424c71af8227b4a438de236b39a3bdfb6d29ddd092fffcbd60",
+          "role": "source"
+        }
+      ],
+      "notes": "Ez az automatikus telepítő R216-et a 4 MB-os, PSRAM nélküli profilon választja. Más memória esetén eltérő verziót telepíthet.",
+      "kind": "multi-profile",
+      "source_tree": "https://github.com/szupert/I-BT-Radio-/tree/87d79474d5f1bce35ae6bb57ca0974151d1cfecf/source/light",
+      "source_commit": "87d79474d5f1bce35ae6bb57ca0974151d1cfecf",
+      "source_zip": "source/LIGHT-R216-source.zip",
+      "source_sha256": "719f0419c3ac3c424c71af8227b4a438de236b39a3bdfb6d29ddd092fffcbd60",
+      "files": 578,
+      "manifest_verified": 578,
+      "source_url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/LIGHT-R216-source.zip",
+      "platformio_env": "lite4"
+    },
+    {
+      "id": "LIGHT-R211",
+      "board": "LIGHT",
+      "version": "R211",
+      "hardware": "4MB PSRAM NELKUL",
+      "stage": "Archív béta",
+      "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/AUTO_20261022/README.md",
+      "assets": [
+        {
+          "name": "I-BT-Radio-Auto4-Install.exe",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/AUTO_20261022/I-BT-Radio-Auto4-Install.exe",
+          "size": 27901892,
+          "sha256": "98fb4ff5d7e3725452575fb6847e1640d50174b2140957fb806a87a1c10dca9e",
+          "role": "exe",
+          "git_blob": "c293f4adb3d7aac0bb033329b777956bd5668b6a"
+        },
+        {
+          "name": "LIGHT-R211-source.zip",
+          "url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/LIGHT-R211-source.zip",
+          "size": 5954461,
+          "sha256": "ef8d5d5c016ad6442201bd98edbf7c226f8b8fec44d23b3e78a766c6a2205898",
+          "role": "source"
+        }
+      ],
+      "notes": "Az automatikus telepítő négy különböző hardverprofilt tartalmaz. Ez a bejegyzés a fenti memóriakiosztásra vonatkozik. A telepítő azonos fájl, a benne lévő profilok eltérnek. Diagnosztikai változat, korlátozott funkciókkal.",
+      "kind": "multi-profile",
+      "source_tree": "https://github.com/szupert/I-BT-Radio-/tree/aafecb84682174926a9fa5ff0ea5cb8d3dabe043/source/light",
+      "source_commit": "aafecb84682174926a9fa5ff0ea5cb8d3dabe043",
+      "source_zip": "source/LIGHT-R211-source.zip",
+      "source_sha256": "ef8d5d5c016ad6442201bd98edbf7c226f8b8fec44d23b3e78a766c6a2205898",
+      "files": 577,
+      "manifest_verified": 577,
+      "source_url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/LIGHT-R211-source.zip",
+      "platformio_env": "lite4"
+    },
+    {
+      "id": "LIGHT-R174",
+      "board": "LIGHT",
+      "version": "R174",
+      "hardware": "ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240",
+      "stage": "Archív béta",
+      "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/R174/README.md",
+      "assets": [
+        {
+          "name": "I-BT-Radio_Light4MB_R174_BETA.zip",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/R174/I-BT-Radio_Light4MB_R174_BETA.zip",
+          "size": 1608438,
+          "sha256": "6f6fac158bffef1255c564a8f769ae4181a44cb69bdb6cceeef4fb150a136f0b",
+          "role": "firmware",
+          "git_blob": "a4c3b7160dffa4caf1296365b019eccceb8813d9",
+          "app": {
+            "member": "I-BT-Radio_Light4MB_R174_BETA/4MB_PSRAM_NELKUL/INSTALLER/firmware.bin",
+            "size": 2357088,
+            "sha256": "3d207ab0fe62d4c97ccc61391463c293d1680d2297075e7678d1d3c2ed00df00",
+            "esp_chip_id": 0
+          }
+        }
+      ],
+      "notes": "A korábbi nyilvános változat az eredeti besorolásával. A telepítés feltételeit és ismert korlátait az adott panel leírása tartalmazza.",
+      "kind": "archive"
+    },
+    {
+      "id": "LIGHT16-R189",
+      "board": "LIGHT16",
+      "version": "R189",
+      "hardware": "16MB PSRAM NELKUL",
+      "stage": "Archív béta",
+      "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM_NELKUL/AUTO_20261022/README.md",
+      "assets": [
+        {
+          "name": "I-BT-Radio-Auto4-Install.exe",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM_NELKUL/AUTO_20261022/I-BT-Radio-Auto4-Install.exe",
+          "size": 27901892,
+          "sha256": "98fb4ff5d7e3725452575fb6847e1640d50174b2140957fb806a87a1c10dca9e",
+          "role": "exe",
+          "git_blob": "c293f4adb3d7aac0bb033329b777956bd5668b6a"
+        }
+      ],
+      "notes": "Az automatikus telepítő négy különböző hardverprofilt tartalmaz. Ez a bejegyzés a fenti memóriakiosztásra vonatkozik. A telepítő azonos fájl, a benne lévő profilok eltérnek.",
+      "kind": "multi-profile"
+    },
+    {
+      "id": "PRO-R176-16MB",
+      "board": "PRO",
+      "version": "R176-16MB",
+      "hardware": "16MB PSRAM",
+      "stage": "Archív béta",
+      "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/AUTO_20261022/README.md",
+      "assets": [
+        {
+          "name": "I-BT-Radio-Auto4-Install.exe",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/AUTO_20261022/I-BT-Radio-Auto4-Install.exe",
+          "size": 27901892,
+          "sha256": "98fb4ff5d7e3725452575fb6847e1640d50174b2140957fb806a87a1c10dca9e",
+          "role": "exe",
+          "git_blob": "c293f4adb3d7aac0bb033329b777956bd5668b6a"
+        },
+        {
+          "name": "PRO-R176-source.zip",
+          "url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/PRO-R176-source.zip",
+          "size": 9740725,
+          "sha256": "81c21aa7b1758335823a1690bc776d37722ad371b8953f755a497124866366eb",
+          "role": "source"
+        }
+      ],
+      "notes": "Az automatikus telepítő négy különböző hardverprofilt tartalmaz. Ez a bejegyzés a fenti memóriakiosztásra vonatkozik. A telepítő azonos fájl, a benne lévő profilok eltérnek. A PRO R176 forrásfa közös fejlesztési alap. A pontos hardverkörnyezetet külön válaszd ki.",
+      "kind": "multi-profile",
+      "source_tree": "https://github.com/szupert/I-BT-Radio-/tree/aafecb84682174926a9fa5ff0ea5cb8d3dabe043/source/pro",
+      "source_commit": "aafecb84682174926a9fa5ff0ea5cb8d3dabe043",
+      "source_zip": "source/PRO-R176-source.zip",
+      "source_sha256": "81c21aa7b1758335823a1690bc776d37722ad371b8953f755a497124866366eb",
+      "files": 550,
+      "manifest_verified": 550,
+      "source_url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/PRO-R176-source.zip",
+      "platformio_env": "small16"
+    },
+    {
+      "id": "PRO-R176-4MB",
+      "board": "PRO",
+      "version": "R176-4MB",
+      "hardware": "4MB PSRAM",
+      "stage": "Archív béta",
+      "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM/AUTO_20261022/README.md",
+      "assets": [
+        {
+          "name": "I-BT-Radio-Auto4-Install.exe",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM/AUTO_20261022/I-BT-Radio-Auto4-Install.exe",
+          "size": 27901892,
+          "sha256": "98fb4ff5d7e3725452575fb6847e1640d50174b2140957fb806a87a1c10dca9e",
+          "role": "exe",
+          "git_blob": "c293f4adb3d7aac0bb033329b777956bd5668b6a"
+        },
+        {
+          "name": "PRO-R176-source.zip",
+          "url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/PRO-R176-source.zip",
+          "size": 9740725,
+          "sha256": "81c21aa7b1758335823a1690bc776d37722ad371b8953f755a497124866366eb",
+          "role": "source"
+        }
+      ],
+      "notes": "Az automatikus telepítő négy különböző hardverprofilt tartalmaz. Ez a bejegyzés a fenti memóriakiosztásra vonatkozik. A telepítő azonos fájl, a benne lévő profilok eltérnek. A PRO R176 forrásfa közös fejlesztési alap. A pontos hardverkörnyezetet külön válaszd ki.",
+      "kind": "multi-profile",
+      "source_tree": "https://github.com/szupert/I-BT-Radio-/tree/aafecb84682174926a9fa5ff0ea5cb8d3dabe043/source/pro",
+      "source_commit": "aafecb84682174926a9fa5ff0ea5cb8d3dabe043",
+      "source_zip": "source/PRO-R176-source.zip",
+      "source_sha256": "81c21aa7b1758335823a1690bc776d37722ad371b8953f755a497124866366eb",
+      "files": 550,
+      "manifest_verified": 550,
+      "source_url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/PRO-R176-source.zip",
+      "platformio_env": "small"
+    },
+    {
+      "id": "PRO-R163",
+      "board": "PRO",
+      "version": "R163",
+      "hardware": "Klasszikus ESP32 · 16 MB flash · PSRAM · 320 × 240",
+      "stage": "Archív béta",
+      "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/V166_R163/README.md",
+      "assets": [
+        {
+          "name": "I-BT-Radio-R163-Install.exe",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/V166_R163/I-BT-Radio-R163-Install.exe",
+          "size": 25287840,
+          "sha256": "878a5225b25a5b0cbf12288464ef9670a62028c935d4934b91c48680e686d1bc",
+          "role": "exe",
+          "git_blob": "605cc474b8c41a10b47a9d225556556fd21305b2"
+        }
+      ],
+      "notes": "A korábbi nyilvános változat az eredeti besorolásával. A telepítés feltételeit és ismert korlátait az adott panel leírása tartalmazza.",
+      "kind": "archive"
+    },
+    {
+      "id": "PRO-R151",
+      "board": "PRO",
+      "version": "R151",
+      "hardware": "Klasszikus ESP32 · 16 MB flash · PSRAM · 320 × 240",
+      "stage": "Archív béta",
+      "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/V166_R151/README.md",
+      "assets": [
+        {
+          "name": "I-BT-Radio-R151-Install.exe",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/V166_R151/I-BT-Radio-R151-Install.exe",
+          "size": 25229950,
+          "sha256": "2be20d4e7f2f31c74b0a2602b615dd22a9b9ebce213b9796a8f7a279b297faa2",
+          "role": "exe",
+          "git_blob": "737e57d29b20ea3a94b46b0c738d252821a2200e"
+        }
+      ],
+      "notes": "A korábbi nyilvános változat az eredeti besorolásával. A telepítés feltételeit és ismert korlátait az adott panel leírása tartalmazza.",
+      "kind": "archive"
+    },
+    {
+      "id": "YB4-014",
+      "board": "YB4",
+      "version": "014",
+      "hardware": "ESP32 · 16 MB flash · PSRAM nélkül · 480 × 320",
+      "stage": "Tesztkiadás",
+      "original": "https://github.com/szupert/I-BT-Radio-/releases/tag/V166-YB4-014",
+      "assets": [
+        {
+          "name": "I-BT-Radio_SD.zip",
+          "size": 2407020,
+          "sha256": "f0d7b1faeefab70b5d1d79c261c49d64490d4d79d8db7eb70b4cf41b338fb1ff",
+          "url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-YB4-014/I-BT-Radio_SD.zip",
+          "role": "sd"
+        },
+        {
+          "name": "I-BT-Radio_Yellowboard_4_V166-YB4-014.zip",
+          "size": 2572799,
+          "sha256": "28ece7b08729911c4d5c03e8fbb0c75c0ec44eedc3eb73f6b6da604b5048f460",
+          "url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-YB4-014/I-BT-Radio_Yellowboard_4_V166-YB4-014.zip",
+          "role": "firmware",
+          "app": {
+            "member": "firmware.bin",
+            "size": 4303888,
+            "sha256": "1bdd1d6f24ab13a2abc87bcf8939839b89dce09f50e7fccf244c05686b1d5443",
+            "esp_chip_id": 0
+          }
+        },
+        {
+          "name": "I-BT-Radio_Yellowboard_4_V166-YB4-014_source.zip",
+          "size": 7341282,
+          "sha256": "51dbc1458e04d604205efce85689d701f786ba0dfeb673284134a2c7295d933f",
+          "url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-YB4-014/I-BT-Radio_Yellowboard_4_V166-YB4-014_source.zip",
+          "role": "source"
+        }
+      ],
+      "notes": "Saját 4″-os panelprofil, fejlesztői forrás és külön SD-csomag. A telepítési címeket a csomag saját partíciós leírása adja meg.",
+      "tag": "V166-YB4-014",
+      "release_commit": "98977c5632de92c181a838da7e675ee7453fed14",
+      "prerelease": true,
+      "kind": "package",
+      "platformio_env": "lite4"
+    },
+    {
+      "id": "BIG-DEV1",
+      "board": "BIG",
+      "version": "DEV1",
+      "hardware": "ESP32-P4 · JC1060 · 16 MB flash",
+      "stage": "Archív béta",
+      "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/BIG_P4_JC1060_DEV1/README.md",
+      "assets": [
+        {
+          "name": "I-BT-Radio_BIG_BETA_Install.exe",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/BIG_P4_JC1060_DEV1/I-BT-Radio_BIG_BETA_Install.exe",
+          "size": 15213063,
+          "sha256": "0f0f34fff7612e772df1da50a36cc3e1c440f2c8c35f9c3c1bef426144d50d2f",
+          "role": "exe",
+          "git_blob": "386fa7c3f6f1c999fb3a3dad652bc0617f9c49ce"
+        },
+        {
+          "name": "firmware.bin",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/BIG_P4_JC1060_DEV1/firmware.bin",
+          "size": 2341152,
+          "sha256": "5293de18293ddf9edcf2e696b763e4867db069ec610d5980179297c6f7f7ab72",
+          "role": "bin",
+          "git_blob": "a88a0d7266ef2a8368f31b7207f3b79fed8f6e6f"
+        }
+      ],
+      "notes": "A BIG saját P4 hardverprofilja. A külön BIN-t és a telepítőt az eredeti panel útmutatója alapján használd.",
+      "kind": "archive"
+    },
+    {
+      "id": "8048-MENU8048C-R4",
+      "board": "8048",
+      "version": "MENU8048C-R4",
+      "hardware": "ESP32-S3 · 16 MB flash · 8 MB PSRAM · 800 × 480 · kapacitív érintés",
+      "stage": "Archív béta",
+      "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/8048/MENU8048C-R4/README.md",
+      "assets": [
+        {
+          "name": "I-BT-Radio-8048-Install.exe",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/8048/MENU8048C-R4/I-BT-Radio-8048-Install.exe",
+          "size": 21909112,
+          "sha256": "15c354e3406173b1b95c3a00aceeab820afca49135c874f705ebc1ed054f7fcc",
+          "role": "exe",
+          "git_blob": "21dd10e8ae3032f51dba9f5997260c8b1e636ea7"
+        },
+        {
+          "name": "8048-MENU8048C-R4-source.zip",
+          "url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/8048-MENU8048C-R4-source.zip",
+          "size": 567934,
+          "sha256": "bc0e3b0f7d7c749117b48e82959a9967533f1355bb6bd1e4df28017b025b8e85",
+          "role": "source"
+        }
+      ],
+      "notes": "Navigációs demó a kapacitív panelhez. A menü és az érintés portolásának kiindulópontja.",
+      "kind": "archive",
+      "source_tree": "https://github.com/szupert/I-BT-Radio-/tree/31af7472bddeb9046d48062d2d9207572e57b391/source/8048",
+      "source_commit": "31af7472bddeb9046d48062d2d9207572e57b391",
+      "source_zip": "source/8048-MENU8048C-R4-source.zip",
+      "source_sha256": "bc0e3b0f7d7c749117b48e82959a9967533f1355bb6bd1e4df28017b025b8e85",
+      "files": 33,
+      "manifest_verified": 31,
+      "source_url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/8048-MENU8048C-R4-source.zip",
+      "platformio_env": "menu8048c"
+    },
+    {
+      "id": "ESP32-R356",
+      "board": "ESP32",
+      "version": "R356",
+      "hardware": "Windows x64 · az eredeti telepítő panelazonosítása szerint",
+      "stage": "Archív béta",
+      "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/V166_R356/README.md",
+      "assets": [
+        {
+          "name": "I-BT-Radio_BETA_Install.exe",
+          "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/V166_R356/I-BT-Radio_BETA_Install.exe",
+          "size": 14268026,
+          "sha256": "14c4df3a8755d5e012636f59d5f05c29c1455d44eb8200bce59b4cbd88ec73b2",
+          "role": "exe",
+          "git_blob": "6fec331249149d89dc2f72f6ff6955092d68a5b2"
+        }
+      ],
+      "notes": "A korábbi nyilvános változat az eredeti besorolásával. A telepítés feltételeit és ismert korlátait az adott panel leírása tartalmazza.",
+      "kind": "archive"
+    }
+  ]
+}
