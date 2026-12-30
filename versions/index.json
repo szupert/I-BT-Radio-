@@ -29,7 +29,9 @@
       "tag": "V166-R479-LIGHT",
       "release_commit": "b529117e460dfd09189416a11191c733b7686617",
       "prerelease": false,
-      "kind": "app-only"
+      "kind": "app-only",
+      "app_elf_sha256": "5a21690e747b598aa160c0f30585fe9f780193e43075b91cba183ae80d31c518",
+      "source_evidence": "unmatched"
     },
     {
       "id": "LIGHT-R471",
@@ -57,7 +59,9 @@
       "tag": "V166-R471-LIGHT",
       "release_commit": "45559bba40474713fb198d83744e1fbbb2174dc9",
       "prerelease": true,
-      "kind": "app-only"
+      "kind": "app-only",
+      "app_elf_sha256": "28ce8c2759625e2c6556b7399c3e161459818db3815728be6f465740df113104",
+      "source_evidence": "unmatched"
     },
     {
       "id": "LIGHT-R418",
@@ -79,13 +83,37 @@
             "sha256": "14502a928b9ca469b3c33b51317088ee234cf4f4bbf46ad3df24b3fa85618caa",
             "esp_chip_id": 0
           }
+        },
+        {
+          "name": "I-BT-Radio_V166-R418-LIGHT_source.zip",
+          "url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-R418-LIGHT/I-BT-Radio_V166-R418-LIGHT_source.zip",
+          "size": 6685851,
+          "sha256": "37a43099ca197b397fdf919a6fdd3de033ec18b9227dbda7a36ed2a1efa3dbd6",
+          "role": "source"
+        },
+        {
+          "name": "I-BT-Radio_V166-R418-LIGHT_source.zip.sha256",
+          "url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-R418-LIGHT/I-BT-Radio_V166-R418-LIGHT_source.zip.sha256",
+          "size": 104,
+          "sha256": "6895e9959d1846756b77cd0fa816d24b5d5c44730638034ecbe4f596fc05ebcc",
+          "role": "source-checksum"
         }
       ],
       "notes": "Az eredeti tesztcsomag tartalmazza a partíciókat és a feltöltőeszközöket. A készülékes ellenőrzés korlátai az eredeti leírásban szerepelnek.",
       "tag": "V166-R418-LIGHT",
       "release_commit": "155c391be75e909ca9dee1074539b28d416c30c7",
       "prerelease": true,
-      "kind": "package"
+      "kind": "package",
+      "app_elf_sha256": "413ac03ce45a74879ff0a719c67c1caa0a142e442ee766bdab9326eb87468785",
+      "source_evidence": "build_records_and_linked_asset",
+      "source_commit": "39e06a06b81cfb476c1205dcbd741bb7b840eb34",
+      "source_tree": "0521fbf446b78c5186201f1baf970e46d1f2cd2e",
+      "source_url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-R418-LIGHT/I-BT-Radio_V166-R418-LIGHT_source.zip",
+      "source_sha256": "37a43099ca197b397fdf919a6fdd3de033ec18b9227dbda7a36ed2a1efa3dbd6",
+      "platformio_env": "lite4",
+      "source_files": 743,
+      "build_reproduced": false,
+      "source_sha256_url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-R418-LIGHT/I-BT-Radio_V166-R418-LIGHT_source.zip.sha256"
     },
     {
       "id": "LIGHT-R352",

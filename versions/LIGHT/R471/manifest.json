@@ -24,5 +24,7 @@
   "tag": "V166-R471-LIGHT",
   "release_commit": "45559bba40474713fb198d83744e1fbbb2174dc9",
   "prerelease": true,
-  "kind": "app-only"
+  "kind": "app-only",
+  "app_elf_sha256": "28ce8c2759625e2c6556b7399c3e161459818db3815728be6f465740df113104",
+  "source_evidence": "unmatched"
 }

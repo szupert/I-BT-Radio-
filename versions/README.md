@@ -4,7 +4,7 @@ Válassz panelt és verziót. A változatszám a saját hardverprofilján belül
 
 **[Források és portolás](PORTOLAS.md)** · [Géppel olvasható lista](index.json) · [SHA-256](SHA256SUMS.txt) · [GitHub Releases](https://github.com/szupert/I-BT-Radio-/releases)
 
-A GitHub általános „Source code” ZIP-je a címke teljes tárolóját adja. Az egyes verzióknál szereplő **Forrás ZIP** közvetlenül a panel projektjét tartalmazza. A három LIGHT kiadás címkéjében a source/light könyvtár az R270 állapotán maradt.
+A GitHub általános „Source code” ZIP-je a címke teljes tárolóját adja. Az egyes verzióknál szereplő **Forrás ZIP** közvetlenül a panel projektjét tartalmazza. Az R418 külön forráscsomagját a kiadás mellékletei között találod. A három LIGHT kiadás címkéjében a source/light könyvtár az R270 állapotán maradt.
 
 ## LIGHT
 
@@ -12,7 +12,7 @@ A GitHub általános „Source code” ZIP-je a címke teljes tárolóját adja.
 |---|---|---|---|---|
 | [R479](LIGHT/R479/) | ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240 | Kiadás | [Eredeti csomag](https://github.com/szupert/I-BT-Radio-/releases/download/V166-R479-LIGHT/I-BT-Radio_LIGHT_R479_app.zip) | — |
 | [R471](LIGHT/R471/) | ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240 | Tesztkiadás | [Eredeti csomag](https://github.com/szupert/I-BT-Radio-/releases/download/V166-R471-LIGHT/I-BT-Radio_LIGHT_R471_app.zip) | — |
-| [R418](LIGHT/R418/) | ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240 | Tesztkiadás | [Eredeti csomag](https://github.com/szupert/I-BT-Radio-/releases/download/V166-R418-LIGHT/I-BT-Radio_LIGHT_R418_TEST.zip) | — |
+| [R418](LIGHT/R418/) | ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240 | Tesztkiadás | [Eredeti csomag](https://github.com/szupert/I-BT-Radio-/releases/download/V166-R418-LIGHT/I-BT-Radio_LIGHT_R418_TEST.zip) | [Forrás ZIP](https://github.com/szupert/I-BT-Radio-/releases/download/V166-R418-LIGHT/I-BT-Radio_V166-R418-LIGHT_source.zip) |
 | [R352](LIGHT/R352/) | ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240 | Archív béta | [Eredeti csomag](https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/V166_R352/I-BT-Radio_R352_BETA.zip) | — |
 | [R270](LIGHT/R270/) | ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240 | Archív béta | [Windows-telepítő](https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/R270/I-BT-Radio-Auto4-Install.exe) | [Forrás ZIP](source/LIGHT-R270-source.zip) |
 | [R216](LIGHT/R216/) | ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240 | Archív béta | [Windows-telepítő](https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/R216/I-BT-Radio-Auto4-Install.exe) | [Forrás ZIP](source/LIGHT-R216-source.zip) |

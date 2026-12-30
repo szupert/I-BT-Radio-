@@ -33,3 +33,13 @@ A ZIP-ből kicsomagolható alkalmazás (3123504 bájt):
 ~~~
 
 [Ellenőrzés és panelválasztás](../../PORTOLAS.md)
+
+## Kiadási azonosító
+
+A R479 eredeti firmware.bin állományából kiolvasott teljes ELF SHA-256:
+
+~~~text
+5a21690e747b598aa160c0f30585fe9f780193e43075b91cba183ae80d31c518
+~~~
+
+Az eredeti kiadás alkalmazásának ellenőrzőösszege egyezik az archivált példánnyal. A pontos fejlesztői munkafa visszaállításához még szükséges a kiadáskor elmentett forráspéldány vagy egy hiánytalan változáslista az igazolt alaphoz.

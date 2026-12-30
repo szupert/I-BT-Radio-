@@ -33,3 +33,13 @@ c887b675485f12aafdf1bb0b597805f1bd3e2db535698add474dc82bae84ecb4  firmware.bin
 ~~~
 
 [Ellenőrzés és panelválasztás](../../PORTOLAS.md)
+
+## Kiadási azonosító
+
+A R471 eredeti firmware.bin állományából kiolvasott teljes ELF SHA-256:
+
+~~~text
+28ce8c2759625e2c6556b7399c3e161459818db3815728be6f465740df113104
+~~~
+
+A megőrzött buildjegyzék az alkalmazáshoz tartozó ELF- és BIN-azonosítót is tartalmazza. A bejegyzett Git-fa R441 verziójú, és a tömörített webfelülete is eltér a kiadott firmware beágyazott tartalmától. A fordítás további helyi módosításokat tartalmazott.
