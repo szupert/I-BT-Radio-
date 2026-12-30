@@ -1,0 +1,43 @@
+{
+  "id": "YB4-014",
+  "board": "YB4",
+  "version": "014",
+  "hardware": "ESP32 · 16 MB flash · PSRAM nélkül · 480 × 320",
+  "stage": "Tesztkiadás",
+  "original": "https://github.com/szupert/I-BT-Radio-/releases/tag/V166-YB4-014",
+  "assets": [
+    {
+      "name": "I-BT-Radio_SD.zip",
+      "size": 2407020,
+      "sha256": "f0d7b1faeefab70b5d1d79c261c49d64490d4d79d8db7eb70b4cf41b338fb1ff",
+      "url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-YB4-014/I-BT-Radio_SD.zip",
+      "role": "sd"
+    },
+    {
+      "name": "I-BT-Radio_Yellowboard_4_V166-YB4-014.zip",
+      "size": 2572799,
+      "sha256": "28ece7b08729911c4d5c03e8fbb0c75c0ec44eedc3eb73f6b6da604b5048f460",
+      "url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-YB4-014/I-BT-Radio_Yellowboard_4_V166-YB4-014.zip",
+      "role": "firmware",
+      "app": {
+        "member": "firmware.bin",
+        "size": 4303888,
+        "sha256": "1bdd1d6f24ab13a2abc87bcf8939839b89dce09f50e7fccf244c05686b1d5443",
+        "esp_chip_id": 0
+      }
+    },
+    {
+      "name": "I-BT-Radio_Yellowboard_4_V166-YB4-014_source.zip",
+      "size": 7341282,
+      "sha256": "51dbc1458e04d604205efce85689d701f786ba0dfeb673284134a2c7295d933f",
+      "url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-YB4-014/I-BT-Radio_Yellowboard_4_V166-YB4-014_source.zip",
+      "role": "source"
+    }
+  ],
+  "notes": "Saját 4″-os panelprofil, fejlesztői forrás és külön SD-csomag. A telepítési címeket a csomag saját partíciós leírása adja meg.",
+  "tag": "V166-YB4-014",
+  "release_commit": "98977c5632de92c181a838da7e675ee7453fed14",
+  "prerelease": true,
+  "kind": "package",
+  "platformio_env": "lite4"
+}

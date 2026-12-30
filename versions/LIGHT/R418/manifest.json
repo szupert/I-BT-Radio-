@@ -1,0 +1,28 @@
+{
+  "id": "LIGHT-R418",
+  "board": "LIGHT",
+  "version": "R418",
+  "hardware": "ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240",
+  "stage": "Tesztkiadás",
+  "original": "https://github.com/szupert/I-BT-Radio-/releases/tag/V166-R418-LIGHT",
+  "assets": [
+    {
+      "name": "I-BT-Radio_LIGHT_R418_TEST.zip",
+      "size": 2150003,
+      "sha256": "1b3e46b7693402a922ec05101655a9504d87bf9dab4919a4bbcc710e36cfe1b9",
+      "url": "https://github.com/szupert/I-BT-Radio-/releases/download/V166-R418-LIGHT/I-BT-Radio_LIGHT_R418_TEST.zip",
+      "role": "firmware",
+      "app": {
+        "member": "INSTALLER/VARIANTS/4MB_PSRAM_NELKUL/INSTALLER/firmware.bin",
+        "size": 3137472,
+        "sha256": "14502a928b9ca469b3c33b51317088ee234cf4f4bbf46ad3df24b3fa85618caa",
+        "esp_chip_id": 0
+      }
+    }
+  ],
+  "notes": "Az eredeti tesztcsomag tartalmazza a partíciókat és a feltöltőeszközöket. A készülékes ellenőrzés korlátai az eredeti leírásban szerepelnek.",
+  "tag": "V166-R418-LIGHT",
+  "release_commit": "155c391be75e909ca9dee1074539b28d416c30c7",
+  "prerelease": true,
+  "kind": "package"
+}

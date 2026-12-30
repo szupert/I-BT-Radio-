@@ -1,0 +1,20 @@
+{
+  "id": "PRO-R163",
+  "board": "PRO",
+  "version": "R163",
+  "hardware": "Klasszikus ESP32 · 16 MB flash · PSRAM · 320 × 240",
+  "stage": "Archív béta",
+  "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/V166_R163/README.md",
+  "assets": [
+    {
+      "name": "I-BT-Radio-R163-Install.exe",
+      "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/V166_R163/I-BT-Radio-R163-Install.exe",
+      "size": 25287840,
+      "sha256": "878a5225b25a5b0cbf12288464ef9670a62028c935d4934b91c48680e686d1bc",
+      "role": "exe",
+      "git_blob": "605cc474b8c41a10b47a9d225556556fd21305b2"
+    }
+  ],
+  "notes": "A korábbi nyilvános változat az eredeti besorolásával. A telepítés feltételeit és ismert korlátait az adott panel leírása tartalmazza.",
+  "kind": "archive"
+}

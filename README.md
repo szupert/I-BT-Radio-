@@ -1,5 +1,9 @@
 # I-BT-Radio
 
+**[Verziók panelenként](versions/README.md) · [Forrás ZIP-ek portoláshoz](versions/PORTOLAS.md)**
+
+Válassz hardvert és verziót. A táblázatban külön elérhetők a kiadások, a korábbi béta-csomagok és a hozzájuk azonosított nyilvános források. A csomag adatlapján megtalálod a panelprofilt és a fájlok SHA-256 ellenőrzőösszegét.
+
 **[Yellowboard 4″ · 014 firmware letöltése](https://github.com/szupert/I-BT-Radio-/releases/download/V166-YB4-014/I-BT-Radio_Yellowboard_4_V166-YB4-014.zip)** · [Kiadási jegyzet és forrás](https://github.com/szupert/I-BT-Radio-/releases/tag/V166-YB4-014) · [SD-kártyacsomag](https://github.com/szupert/I-BT-Radio-/releases/download/V166-YB4-014/I-BT-Radio_SD.zip) · [SD és ARTWORK mappa](SD/)
 
 Internetrádió, SD-lejátszó, ébresztőóra és relaxációs programok a klasszikus ESP32-WROOM-os, 320 × 240-es érintőkijelzős rádióhoz. A LIGHT kiadás 4 MB flashsel, PSRAM nélkül fut.

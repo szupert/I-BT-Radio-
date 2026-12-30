@@ -1,0 +1,2 @@
+ab6d4b30e0f03694f568adc9e291d556d46eda8470d44cb5a4283ccf305fb7f4  I-BT-Radio-Auto4-Install.exe
+696efc428bd881f6c22ceda22c88aeaa9cf8758dc6dafcadd6d9b6beb359178b  LIGHT-R270-source.zip

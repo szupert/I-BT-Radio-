@@ -1,0 +1,35 @@
+{
+  "id": "PRO-R176-4MB",
+  "board": "PRO",
+  "version": "R176-4MB",
+  "hardware": "4MB PSRAM",
+  "stage": "Archív béta",
+  "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM/AUTO_20261022/README.md",
+  "assets": [
+    {
+      "name": "I-BT-Radio-Auto4-Install.exe",
+      "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM/AUTO_20261022/I-BT-Radio-Auto4-Install.exe",
+      "size": 27901892,
+      "sha256": "98fb4ff5d7e3725452575fb6847e1640d50174b2140957fb806a87a1c10dca9e",
+      "role": "exe",
+      "git_blob": "c293f4adb3d7aac0bb033329b777956bd5668b6a"
+    },
+    {
+      "name": "PRO-R176-source.zip",
+      "url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/PRO-R176-source.zip",
+      "size": 9740725,
+      "sha256": "81c21aa7b1758335823a1690bc776d37722ad371b8953f755a497124866366eb",
+      "role": "source"
+    }
+  ],
+  "notes": "Az automatikus telepítő négy különböző hardverprofilt tartalmaz. Ez a bejegyzés a fenti memóriakiosztásra vonatkozik. A telepítő azonos fájl, a benne lévő profilok eltérnek. A PRO R176 forrásfa közös fejlesztési alap. A pontos hardverkörnyezetet külön válaszd ki.",
+  "kind": "multi-profile",
+  "source_tree": "https://github.com/szupert/I-BT-Radio-/tree/aafecb84682174926a9fa5ff0ea5cb8d3dabe043/source/pro",
+  "source_commit": "aafecb84682174926a9fa5ff0ea5cb8d3dabe043",
+  "source_zip": "source/PRO-R176-source.zip",
+  "source_sha256": "81c21aa7b1758335823a1690bc776d37722ad371b8953f755a497124866366eb",
+  "files": 550,
+  "manifest_verified": 550,
+  "source_url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/PRO-R176-source.zip",
+  "platformio_env": "small"
+}

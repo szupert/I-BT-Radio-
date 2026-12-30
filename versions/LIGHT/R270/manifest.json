@@ -1,0 +1,35 @@
+{
+  "id": "LIGHT-R270",
+  "board": "LIGHT",
+  "version": "R270",
+  "hardware": "ESP32 · 4 MB flash · PSRAM nélkül · 320 × 240",
+  "stage": "Archív béta",
+  "original": "https://github.com/szupert/I-BT-Radio-/blob/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/R270/README.md",
+  "assets": [
+    {
+      "name": "I-BT-Radio-Auto4-Install.exe",
+      "url": "https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/4MB_PSRAM_NELKUL/R270/I-BT-Radio-Auto4-Install.exe",
+      "size": 28274332,
+      "sha256": "ab6d4b30e0f03694f568adc9e291d556d46eda8470d44cb5a4283ccf305fb7f4",
+      "role": "exe",
+      "git_blob": "616e9cd6a23d58c7b831e74fcb1f7efbb4fe62cc"
+    },
+    {
+      "name": "LIGHT-R270-source.zip",
+      "url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/LIGHT-R270-source.zip",
+      "size": 6296995,
+      "sha256": "696efc428bd881f6c22ceda22c88aeaa9cf8758dc6dafcadd6d9b6beb359178b",
+      "role": "source"
+    }
+  ],
+  "notes": "Ez az automatikus telepítő R270-et a 4 MB-os, PSRAM nélküli profilon választja. Más memória esetén eltérő verziót telepíthet.",
+  "kind": "multi-profile",
+  "source_tree": "https://github.com/szupert/I-BT-Radio-/tree/bf7573ca8235e4d2d4d3b78597cd4e6ab43356d4/source/light",
+  "source_commit": "bf7573ca8235e4d2d4d3b78597cd4e6ab43356d4",
+  "source_zip": "source/LIGHT-R270-source.zip",
+  "source_sha256": "696efc428bd881f6c22ceda22c88aeaa9cf8758dc6dafcadd6d9b6beb359178b",
+  "files": 644,
+  "manifest_verified": 644,
+  "source_url": "https://github.com/szupert/I-BT-Radio-/raw/refs/heads/main/versions/source/LIGHT-R270-source.zip",
+  "platformio_env": "lite4"
+}
