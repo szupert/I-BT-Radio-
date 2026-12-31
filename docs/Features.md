@@ -19,6 +19,27 @@
 
 ---
 
+## Merre tovább a BIG/P4-gyel? (2026. december 31.)
+
+A BIG-et szeretném úgy továbbfejleszteni, hogy ne csak rádió legyen. Este segítsen lelassulni és elaludni, reggel pedig lehetőleg akkor ébresszen, amikor már könnyebb felkelni. Az alábbi ötletek a következő fejlesztésekhez tartoznak, a jelenlegi letölthető firmware-ek még nem tartalmazzák őket.
+
+- **Okosórás kapcsolat.** Pulzus, az ütések közötti időköz, légzésszám és mozgás átvétele Bluetooth-on. Elsőként a Garmin Connect IQ platformjával foglalkozom, később Samsung Galaxy Watch, Wear OS, Apple Watch, Polar és más órák is sorra kerülhetnek. Nem minden óra adja ki ugyanezeket az adatokat.
+- **Biofeedback relaxáció.** Az ILUMINA fény- és hanginstalláció adta az ötletet: a rádió a szívritmus változásához igazítaná a fény és a hang intenzitását. Saját légzésvezetést, pulzusgörbét, finom fényátmeneteket és saját vagy szabadon használható hanganyagokat szeretnék hozzá.
+- **Intelligens, lágy ébresztés.** Beállítható időablak az ébresztés előtt, amelyben a rádió megpróbálja felismerni, mikor vagyunk közelebb az ébredéshez. Fokozatosan erősödő fény, majd halk hang. Ha nincs megbízható adat, a rádió a beállított időpontban ébreszt.
+- **Elalváshoz igazodó hang.** Az esti háttérhang fokozatosan elhalkulhat, amikor a rádió elalvást észlel. Éjszakai felébredésnél opcionálisan, halkan visszatérhet.
+- **Rövid pihenő és műszakos ébresztés.** Egyszerű, ismételhető power nap program, valamint nappalos, éjszakás és váltott műszakhoz külön alvás- és ébresztési rutinok.
+- **Saját légzésritmus.** Választható, kényelmes légzési ütem, és később az egyéni pulzusmintához igazítható gyakorlás.
+- **Szobához igazodó hang és fény.** Opcionális környezeti érzékelőkkel a háttérhang és a fényerő finom szabályozása. A zajszintmérés nem igényel beszéd- vagy hangfelvétel tárolását.
+- **Két külön ébresztési profil.** Két, önként csatlakoztatott okosóra adatai elkülöníthetők; a megfelelő személy ébresztése akár az órája rezgésével is történhet.
+- **Óra nélküli használat.** Később egy érintésmentes mozgás- és légzésérzékelő is jól jöhet. Az alap ébresztő és relaxáció természetesen érzékelő nélkül is működjön.
+- **Alvási szokások áttekintése.** Helyi napló, személyes visszajelzések és egyszerű lefekvési emlékeztető, amely a saját ritmusunkhoz alkalmazkodik.
+
+A cél az, hogy a rádió alapvetően önálló, telefon és internet nélkül is használható legyen. A többféle okosóra támogatásához opcionális helyi integrációkat is szeretnék, például a Sleep as Android és a Home Assistant felé. A pulzus- és alvásadatokat a rádió csak a felhasználó engedélyével kezelné; az alvásállapot becslés, nem orvosi mérés.
+
+Az ötlet forrásai: [ILUMINA](https://ilumina-art.com/), [Sleep as Android](https://sleep.urbandroid.org/docs/sleep/smart_wake_up.html), [Muse](https://choosemuse.com/pages/starter-guide-muse-s), [Oura](https://support.ouraring.com/hc/en-us/articles/360025445154-Bedtime-Guidance), [Timeshifter](https://www.timeshifter.com/shift-work-app).
+
+---
+
 ## Korábbi verziók
 
 # Funkciók és fejlesztési állapot — V166-R125 BETA
