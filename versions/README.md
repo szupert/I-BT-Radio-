@@ -34,7 +34,9 @@ A GitHub általános „Source code” ZIP-je a címke teljes tárolóját adja.
 | [R163](PRO/R163/) | Klasszikus ESP32 · 16 MB flash · PSRAM · 320 × 240 | Archív béta | [Windows-telepítő](https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/V166_R163/I-BT-Radio-R163-Install.exe) | — |
 | [R151](PRO/R151/) | Klasszikus ESP32 · 16 MB flash · PSRAM · 320 × 240 | Archív béta | [Windows-telepítő](https://raw.githubusercontent.com/szupert/I-BT-Radio-/31af7472bddeb9046d48062d2d9207572e57b391/beta/16MB_PSRAM/V166_R151/I-BT-Radio-R151-Install.exe) | — |
 
-## Yellowboard 4″
+## JULIUS / Yellowboard 4″
+
+A 052 R2 készülékes zárópróbája 2027. január 1-jén lezárult. A [friss funkciólista](../docs/Features.md#julius-4--052-r2-2027-január-1) bemutatja az újdonságokat. A 052 R2 firmware még nem nyilvános; a letölthető csomag változatlanul a 014-es.
 
 | Verzió | Hardver | Státusz | Letöltés | Portolás |
 |---|---|---|---|---|
