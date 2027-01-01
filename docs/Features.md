@@ -19,6 +19,20 @@
 
 ---
 
+## JULIUS 4″ – 052 R2 (2027. január 1.)
+
+A JULIUS-nál a kényelmes kezelés és a folyamatos rádiózás volt most a fő szempontom. A 16 MiB flashsel szerelt, PSRAM nélküli panelen a következő javításokat próbáltam ki:
+
+- **Fotós főmenü forgatógombbal.** A kijelölt csempe két szélén sárga jelzés látható, rövid gombnyomással megnyitható. Ha kevés a belső memória, a rádió a beépített fotós menüt használja.
+- **Automatikus visszaváltás.** SD-lejátszás után nem kell külön elindítani a rádiót. A négy mért visszatérés 268–361 ms alatt sikerült.
+- **Webes kezelés lejátszás közben.** A helyi IP-cím és az `ibtradio.local` használatával a zárópróba 12 kéréséből mind a 12 sikerült. A korábbi hálózati kapcsolatszakadásokat ettől külön kezeltem.
+- **Távirányító tanítása.** A tanítás elindítható és megszakítható, a beolvasott kód elmenthető, a dupla hozzárendelésnél ütközést jelez. Az OK maradt Play/Stop; újratanítás és újraindítás után mind a 63 kódhely megmaradt, a fizikai gombpróba működött.
+- **Stabilabb menü.** Két teljes bejáráson 55 oldal, 381/381 kirajzolt menüsor és 23/23 vezérelt lépés sikerült. Nem volt rendellenes újraindulás, DMA-túllépés vagy I²S meghajtóhiba. A hangszórón hallható folytonosságot ez a műszeres mérés önmagában nem bizonyítja.
+
+A 052 R2 készülékes zárópróbájával befejeztem ezt a fejlesztési kört. A nyilvános letöltés még a [014-es változat](https://github.com/szupert/I-BT-Radio-/releases/tag/V166-YB4-014).
+
+---
+
 ## Merre tovább a BIG/P4-gyel? (2026. december 31.)
 
 A BIG-et szeretném úgy továbbfejleszteni, hogy ne csak rádió legyen. Este segítsen lelassulni és elaludni, reggel pedig lehetőleg akkor ébresszen, amikor már könnyebb felkelni. Az alábbi ötletek a következő fejlesztésekhez tartoznak, a jelenlegi letölthető firmware-ek még nem tartalmazzák őket.
