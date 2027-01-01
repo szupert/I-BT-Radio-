@@ -19,13 +19,23 @@ A nyilvános ZIP meglévő, azonos partíciókiosztású R478 LIGHT rádió fris
 | Változat | Hardver és kiadás |
 |---|---|
 | LIGHT | Klasszikus ESP32-WROOM, 320 × 240, 4 MB flash. Az R479 PSRAM nélkül működik. A fenti ZIP meglévő R478 LIGHT frissítéséhez készült. |
-| Yellowboard 4″ | ESP32-32E, 480 × 320, 16 MiB flash, PSRAM nélkül. [014-es kiadás](https://github.com/szupert/I-BT-Radio-/releases/tag/V166-YB4-014) |
+| JULIUS / Yellowboard 4″ | ESP32-32E, 480 × 320, 16 MiB flash, PSRAM nélkül. [052 R2 fejlesztési állapot](#julius-4-yellowboard--052-r2) · [014-es letöltés](https://github.com/szupert/I-BT-Radio-/releases/tag/V166-YB4-014) |
 | SMALL / PRO16 | ESP32-WROOM-32, 2,8″-os, 320 × 240 képpontos Yellow Board, 16 MiB flash és külső PSRAM. [Bekötés](#small--pro16-bekötés) |
 | BIG P4 | A JC1060 fejlesztői csomag 1024 × 600-as érintőkijelzőt, C6 Wi-Fi-t és beépített ES8311 monó hangot használ. [Kompatibilis panel és letöltés](beta/BIG_P4_JC1060_DEV1/README.md) |
 
-## Yellowboard 4″ · 014
+## JULIUS 4″ (Yellowboard) · 052 R2
 
-A 16 MiB flashsel szerelt ESP32-32E Yellowboard 480 × 320 képpontos ST7796S kijelzőt, XPT2046 érintőt és beépített monó DAC-ot használ. PSRAM nélkül fut.
+A JULIUS az I-BT-Radio 4″-os, 480 × 320 képpontos változata, ESP32-32E-vel, 16 MiB flashsel és PSRAM nélkül. Az ST7796S kijelző, az XPT2046 érintő és a beépített monó hangkimenet maradt a hardver alapja.
+
+**2027. január 1.** A 052 R2 készülékes zárópróbáját befejeztem. Az SD-lejátszásból a rádióra visszatérve már nem kell újra megnyomni a lejátszás gombját; a helyi webfelület lejátszás közben is működött, és az újratanított infragomb újraindítás után is megmaradt.
+
+- Két teljes menübejárás: mindkét alkalommal 55 oldal, 381/381 menüsor és 23/23 lépés.
+- Négy SD → rádió váltás: 268–361 ms alatt újra aktív hálózati lejátszás, újabb gombnyomás nélkül.
+- Azonos Wi-Fi-n a helyi webfelület IP-címmel és `ibtradio.local` névvel is elérhető volt: 12/12 sikeres kérés a zárópróbán.
+- A fizikai távirányító tanítása, az OK (Play/Stop) működése és a 63 infrakódhely megőrzése újraindítás után is sikerült.
+- A két teljes menüpróba alatt nem történt rendellenes újraindulás, DMA-túllépés vagy I²S meghajtóhiba. A hangszórós meghallgatás ettől külön ellenőrzés.
+
+A 052 R2 még nem tölthető le a GitHubról. A [014-es firmware](https://github.com/szupert/I-BT-Radio-/releases/tag/V166-YB4-014) és annak SD-csomagja továbbra is elérhető; az alábbi alapfunkciók már ehhez a korábbi kiadáshoz tartoznak.
 
 - **JULIUS lejátszó.** Két PCM-jelszintmérő, előpufferelési jelzés és basszusvezérelt csőfény. A nyitókép és a fotós főmenü a belső flashben van.
 - **Online adókeresés.** A csőre koppintva nyílik. Ország, stílus, név, minimális bitráta és hangformátum állítható. A találat a készüléken menthető.
