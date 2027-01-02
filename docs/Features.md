@@ -25,11 +25,11 @@ A JULIUS-nál a kényelmes kezelés és a folyamatos rádiózás volt most a fő
 
 - **Fotós főmenü forgatógombbal.** A kijelölt csempe két szélén sárga jelzés látható, rövid gombnyomással megnyitható. Ha kevés a belső memória, a rádió a beépített fotós menüt használja.
 - **Automatikus visszaváltás.** SD-lejátszás után nem kell külön elindítani a rádiót. A négy mért visszatérés 268–361 ms alatt sikerült.
-- **Webes kezelés lejátszás közben.** A helyi IP-cím és az `ibtradio.local` használatával a zárópróba 12 kéréséből mind a 12 sikerült. A korábbi hálózati kapcsolatszakadásokat ettől külön kezeltem.
+- **Webes kezelés lejátszás közben.** Közös Wi-Fi-n a `ibtradio.local` névvel 8/8, közvetlen IP-címmel 4/4 kérés sikerült. A névfeloldás 6–14 ms, a lejátszó állapotának lekérdezése 43–52 ms volt. A kézi ellenőrzésben a 12 kéréses sorozaton kívül kétszer megszakadt a kapcsolat.
 - **Távirányító tanítása.** A tanítás elindítható és megszakítható, a beolvasott kód elmenthető, a dupla hozzárendelésnél ütközést jelez. Az OK maradt Play/Stop; újratanítás és újraindítás után mind a 63 kódhely megmaradt, a fizikai gombpróba működött.
 - **Stabilabb menü.** Két teljes bejáráson 55 oldal, 381/381 kirajzolt menüsor és 23/23 vezérelt lépés sikerült. Nem volt rendellenes újraindulás, DMA-túllépés vagy I²S meghajtóhiba. A hangszórón hallható folytonosságot ez a műszeres mérés önmagában nem bizonyítja.
 
-A 052 R2 készülékes zárópróbájával befejeztem ezt a fejlesztési kört. A nyilvános letöltés még a [014-es változat](https://github.com/szupert/I-BT-Radio-/releases/tag/V166-YB4-014).
+A 052 R2 készülékes zárópróbájával befejeztem ezt a fejlesztési kört. A [panelválasztóban](../ROADMAP.md) elérhető tesztkiadás a [014-es változat](https://github.com/szupert/I-BT-Radio-/releases/tag/V166-YB4-014).
 
 ---
 

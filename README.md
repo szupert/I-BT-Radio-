@@ -1,6 +1,6 @@
 # I-BT-Radio
 
-**[Verziók panelenként](versions/README.md) · [Forrás ZIP-ek portoláshoz](versions/PORTOLAS.md)**
+**[Verziók panelenként](versions/README.md) · [Forrás ZIP-ek portoláshoz](versions/PORTOLAS.md)** · [Közös roadmap és panelválasztó](ROADMAP.md)
 
 Válassz hardvert és verziót. A táblázatban külön elérhetők a kiadások, a korábbi béta-csomagok és a hozzájuk azonosított nyilvános források. A csomag adatlapján megtalálod a panelprofilt és a fájlok SHA-256 ellenőrzőösszegét.
 
@@ -31,8 +31,8 @@ A JULIUS az I-BT-Radio 4″-os, 480 × 320 képpontos változata, ESP32-32E-vel,
 
 - Két teljes menübejárás: mindkét alkalommal 55 oldal, 381/381 menüsor és 23/23 lépés.
 - Négy SD → rádió váltás: 268–361 ms alatt újra aktív hálózati lejátszás, újabb gombnyomás nélkül.
-- Azonos Wi-Fi-n a helyi webfelület IP-címmel és `ibtradio.local` névvel is elérhető volt: 12/12 sikeres kérés a zárópróbán.
-- A fizikai távirányító tanítása, az OK (Play/Stop) működése és a 63 infrakódhely megőrzése újraindítás után is sikerült.
+- Rádiózás közben, közös Wi-Fi-n mind a 12 kérés sikerült. Nyolcat a `ibtradio.local` névvel, négyet IP-címmel indítottam. A próbasoron kívül két kapcsolat megszakadt.
+- Az OK gomb a lejátszást indítja és állítja meg. A tanító jelezte a már foglalt kódot. Újratanítás és újraindítás után mind a 63 gombhely kiosztása változatlan maradt.
 - A két teljes menüpróba alatt nem történt rendellenes újraindulás, DMA-túllépés vagy I²S meghajtóhiba. A hangszórós meghallgatás ettől külön ellenőrzés.
 
 A 052 R2 még nem tölthető le a GitHubról. A [014-es firmware](https://github.com/szupert/I-BT-Radio-/releases/tag/V166-YB4-014) és annak SD-csomagja továbbra is elérhető; az alábbi alapfunkciók már ehhez a korábbi kiadáshoz tartoznak.

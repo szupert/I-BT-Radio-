@@ -1,3 +1,9 @@
+## JULIUS 4″ · webes és infrás zárópróba
+
+A [készülékes mérések](docs/Features.md#julius-4--052-r2-2027-január-1) a 052 R2 verzióra vonatkoznak. Lejátszás közben 12/12 webes kérésre érkezett válasz. A távirányító OK gombja újratanítás és újraindítás után is megőrizte a Play/Stop funkciót. A [verziójegyzékben](versions/README.md) a JULIUS letöltése továbbra is a 014-es tesztkiadás.
+
+[Panelválasztó](ROADMAP.md)
+
 ## R270 Light4MB ·2026.10.26.
 
 Gépen ellenőrzött boot-, fejléc-, koppintás- és listajavítás; R269 MP3-cím/BT-görgetés benne van. Teljes aktuális Light-forrás, előképek, menüútmutató és négyprofilos beágyazott futtatókörnyezetű EXE. R270 készülékes próba még szükséges; korábbi nyitott hibák megmaradnak. [Részletek](docs/LIGHT_R270_TEST_GUIDE.md).
