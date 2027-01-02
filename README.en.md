@@ -1,5 +1,7 @@
 # I-BT-Radio — Light / Pro
 
+[Board and version guide (Hungarian)](ROADMAP.md)
+
 ESP32 internet radio with a local display, SD playback and Bluetooth audio routes. LIGHT uses no PSRAM; PRO uses PSRAM. Hardware profiles and wiring differ.
 
 [Controls and menus](docs/menu/README.md) · [Hardware](hardware/README.md) · [Features](docs/Features.md) · [Source](source/README.md)

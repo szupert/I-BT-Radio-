@@ -1,5 +1,7 @@
 # I-BT-Radio · verziók
 
+[Panelválasztó és közös roadmap](../ROADMAP.md) · [Változásnapló](../CHANGELOG.md)
+
 Válassz panelt és verziót. A változatszám a saját hardverprofilján belül érvényes. A letöltési linkek egy adott kiadásra vagy rögzített Git-revízióra mutatnak. A fájlok letöltése semmit sem ír a rádióra.
 
 **[Források és portolás](PORTOLAS.md)** · [Géppel olvasható lista](index.json) · [SHA-256](SHA256SUMS.txt) · [GitHub Releases](https://github.com/szupert/I-BT-Radio-/releases)
@@ -36,7 +38,9 @@ A GitHub általános „Source code” ZIP-je a címke teljes tárolóját adja.
 
 ## JULIUS / Yellowboard 4″
 
-A 052 R2 készülékes zárópróbája 2027. január 1-jén lezárult. A [friss funkciólista](../docs/Features.md#julius-4--052-r2-2027-január-1) bemutatja az újdonságokat. A 052 R2 firmware még nem nyilvános; a letölthető csomag változatlanul a 014-es.
+**Letölthető változat: [014](YB4/014/README.md).** Az SD-csomag, a firmware és a hozzá tartozó forrás ugyanahhoz a tesztkiadáshoz készült.
+
+A 052 R2 készülékes zárópróbája 2027. január 1-jén lezárult. A [friss funkciólista](../docs/Features.md#julius-4--052-r2-2027-január-1) bemutatja az újdonságokat. A 052 R2-höz itt nincs letölthető firmware.
 
 | Verzió | Hardver | Státusz | Letöltés | Portolás |
 |---|---|---|---|---|
